@@ -2,189 +2,537 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<title>Unité de recherche génétique — Crypto Future Tech</title>
+<title>GeneProof — la longévité décryptée en 5 univers · Crypto Future Tech</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="GeneProof : fiches de preuves publiées sur les gènes de longévité. Données OpenGenes, structures Atomica, lecture C2S. Aucune promesse, aucune prédiction individuelle.">
+<meta name="description" content="Cinq voies biologiques du vieillissement, décryptées gène par gène : NAD+, autophagie, sénescence, antioxydants, signalisation mTOR. Chaque fiche est sourcée, chiffrée, livrée en 48 h. Documentation de recherche, pas un avis médical.">
 <style>
-  :root{--bg:#0b0b0d;--card:#131317;--line:#26262b;--txt:#e8e8ea;--dim:#9a9aa4;--acc:#7ee0b8;--acc2:#e3b04b}
+  :root{
+    --ink:#12211b; --muted:#5a6a63; --line:#e4e8e1; --bg:#fbfbf8; --paper:#ffffff;
+    --green:#0e6b4e; --green-soft:#e8f5ef;
+    --u1:#b45309; --u1s:#fff7ea;
+    --u2:#047857; --u2s:#ecfdf5;
+    --u3:#be123c; --u3s:#fff1f3;
+    --u4:#1d4ed8; --u4s:#eff5ff;
+    --u5:#6d28d9; --u5s:#f6f2ff;
+    --radius:18px;
+  }
   *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
-  a{color:var(--acc);text-decoration:none}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:var(--green);text-decoration:none}
   a:hover{text-decoration:underline}
-  .wrap{max-width:1000px;margin:0 auto;padding:0 22px}
-  nav{border-bottom:1px solid var(--line);padding:16px 0;font-size:14px;display:flex;gap:18px;flex-wrap:wrap;align-items:center}
-  nav .brand{font-weight:700;letter-spacing:.5px;color:var(--txt)}
-  nav .sep{color:var(--line)}
-  header{padding:70px 0 40px}
-  .kicker{font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--acc);margin-bottom:14px}
-  h1{font-size:44px;line-height:1.12;margin:0 0 18px;font-weight:750}
-  h1 em{color:var(--acc);font-style:normal}
-  .lead{font-size:19px;color:var(--dim);max-width:760px}
-  .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-  .btn{display:inline-block;padding:12px 20px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--txt);font-weight:600}
-  .btn.p{background:var(--acc);color:#07130f;border-color:var(--acc)}
-  section{padding:46px 0;border-top:1px solid var(--line)}
-  h2{font-size:26px;margin:0 0 8px}
-  .sub{color:var(--dim);margin:0 0 26px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
-  .card h3{margin:0 0 8px;font-size:17px}
-  .card p{margin:0;color:var(--dim);font-size:14.5px}
-  table{width:100%;border-collapse:collapse;font-size:15px}
-  th,td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line)}
-  th{color:var(--dim);font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.6px}
-  td b{font-size:17px}
-  .ok{color:var(--acc)}
-  .zero{color:var(--acc2)}
-  .pill{display:inline-block;padding:2px 9px;border-radius:999px;border:1px solid var(--line);font-size:12px;color:var(--dim)}
-  .prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
-  .price{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
-  .price .num{font-size:34px;font-weight:750;margin:6px 0}
-  .price ul{margin:10px 0 0;padding-left:18px;color:var(--dim);font-size:14.5px}
-  .notice{border-left:3px solid var(--acc2);padding:10px 16px;background:#15130f;border-radius:8px;color:#e6d3ae;font-size:14.5px}
-  footer{padding:40px 0 60px;color:var(--dim);font-size:14px;border-top:1px solid var(--line)}
-  code{background:#1b1b20;padding:2px 6px;border-radius:6px;font-size:13.5px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  .trust{background:#0f231c;color:#dfeee8;font-size:13px;letter-spacing:.2px}
+  .trust .wrap{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;padding:9px 24px}
+  .trust span{display:inline-flex;align-items:center;gap:7px}
+  .dot{width:6px;height:6px;border-radius:50%;background:#4ade80;display:inline-block}
+  nav{background:rgba(251,251,248,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 24px}
+  .marque{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.2px;color:var(--ink)}
+  .logo{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#0e6b4e,#4ade80);display:grid;place-items:center;color:#fff;font-size:15px;font-weight:800}
+  nav .liens{display:flex;gap:20px;font-size:14.5px;font-weight:600;color:#33443c;flex-wrap:wrap}
+  nav .liens a{color:#33443c}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:12px;font-weight:700;font-size:15px;border:1px solid transparent;transition:.15s transform,.15s box-shadow;cursor:pointer}
+  .btn:hover{text-decoration:none;transform:translateY(-1px)}
+  .btn-p{background:var(--green);color:#fff;box-shadow:0 10px 24px -12px rgba(14,107,78,.55)}
+  .btn-p:hover{background:#0b5a41}
+  .btn-o{background:#fff;color:var(--ink);border-color:var(--line)}
+  .btn-o:hover{border-color:#b9c5bd}
+  .btn-sm{padding:10px 16px;font-size:14px;border-radius:10px}
+  header.hero{padding:64px 0 34px}
+  .hero-grille{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+  .kicker{display:inline-flex;align-items:center;gap:9px;background:var(--green-soft);color:#0b5a41;font-size:12.5px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;padding:8px 13px;border-radius:999px;margin-bottom:20px}
+  h1{font-size:clamp(34px,4.6vw,56px);line-height:1.06;letter-spacing:-1.6px;margin:0 0 20px;font-weight:850}
+  h1 em{font-style:normal;color:var(--green);position:relative;white-space:nowrap}
+  h1 em::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:10px;background:#bdf2d6;z-index:-1;border-radius:4px}
+  .chapeau{font-size:19px;color:#41524a;max-width:600px;margin:0 0 26px}
+  .actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+  .micro-preuve{font-size:13.5px;color:var(--muted);display:flex;gap:16px;flex-wrap:wrap;margin-top:16px}
+  .micro-preuve b{color:var(--ink)}
+  .visuel{position:relative}
+  .visuel img{width:100%;height:430px;object-fit:cover;border-radius:26px;box-shadow:0 30px 60px -30px rgba(18,33,27,.45)}
+  .carte-flottante{position:absolute;left:-22px;bottom:26px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:0 18px 40px -18px rgba(18,33,27,.3);min-width:250px}
+  .carte-flottante .gene{font-weight:850;font-size:17px}
+  .carte-flottante .chiffre{font-size:26px;font-weight:850;color:var(--green);line-height:1.1;margin-top:4px}
+  .carte-flottante .note{font-size:12.5px;color:var(--muted)}
+  .bande{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}
+  .bande .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:24px}
+  .bande .cell{padding:6px 16px;border-left:1px solid var(--line)}
+  .bande .cell:first-child{border-left:0}
+  .bande b{display:block;font-size:30px;font-weight:850;letter-spacing:-1px;color:var(--ink)}
+  .bande span{font-size:13px;color:var(--muted)}
+  .adn{height:86px;background:url("img/hero-dna.jpg") center/cover no-repeat;opacity:.9}
+  section{padding:66px 0}
+  .sur-titre{font-size:12.5px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--green);margin:0 0 10px}
+  h2{font-size:clamp(27px,3.2vw,38px);letter-spacing:-1px;line-height:1.15;margin:0 0 12px;font-weight:850}
+  .sous{color:#4a5b53;font-size:18px;max-width:720px;margin:0 0 34px}
+  .univers{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center;padding:44px 0;border-top:1px solid var(--line)}
+  .univers:first-of-type{border-top:0}
+  .univers.inverse .txt{order:2}
+  .univers.inverse .img{order:1}
+  .badge{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;padding:7px 12px;border-radius:999px;margin-bottom:14px}
+  .univers h3{font-size:clamp(23px,2.6vw,31px);letter-spacing:-.7px;margin:0 0 10px;font-weight:850}
+  .univers p{color:#43554c;margin:0 0 16px}
+  .genes{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+  .gene-chip{font-size:13px;font-weight:750;padding:6px 11px;border-radius:9px;border:1px solid var(--line);background:#fff;color:var(--ink)}
+  .data{display:flex;gap:26px;flex-wrap:wrap;margin:0 0 20px}
+  .data div{font-size:13.5px;color:var(--muted)}
+  .data b{display:block;font-size:22px;color:var(--ink);font-weight:850;letter-spacing:-.4px}
+  .univers .img img{width:100%;height:340px;object-fit:cover;border-radius:22px;border:1px solid var(--line)}
+  .univers .img .legende{font-size:12.5px;color:var(--muted);margin-top:8px}
+  .univers.u1 .badge{background:var(--u1s);color:var(--u1)}
+  .univers.u2 .badge{background:var(--u2s);color:var(--u2)}
+  .univers.u3 .badge{background:var(--u3s);color:var(--u3)}
+  .univers.u4 .badge{background:var(--u4s);color:var(--u4)}
+  .univers.u5 .badge{background:var(--u5s);color:var(--u5)}
+  .compare{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow-x:auto}
+  .compare table{width:100%;border-collapse:collapse;min-width:640px}
+  .compare th,.compare td{padding:16px 18px;text-align:left;border-bottom:1px solid var(--line);font-size:15px;vertical-align:top}
+  .compare th{background:#f4f7f3;font-size:13px;text-transform:uppercase;letter-spacing:.8px;color:#41524a}
+  .compare td:first-child{font-weight:700}
+  .compare .oui{color:var(--green);font-weight:800}
+  .compare .non{color:#9aa8a1}
+  .exemple{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+  .apercu{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:0 24px 50px -34px rgba(18,33,27,.35)}
+  .apercu .entete{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:14px}
+  .apercu .entete b{font-size:22px;letter-spacing:-.5px}
+  .apercu .pill{font-size:11.5px;font-weight:800;letter-spacing:1px;text-transform:uppercase;background:var(--green-soft);color:#0b5a41;padding:5px 10px;border-radius:999px}
+  .apercu table{width:100%;border-collapse:collapse;font-size:14.5px}
+  .apercu td{padding:9px 0;border-bottom:1px dashed var(--line);color:#43554c}
+  .apercu td:last-child{text-align:right;font-weight:800;color:var(--ink)}
+  .checklist{list-style:none;padding:0;margin:0}
+  .checklist li{display:flex;gap:11px;align-items:flex-start;margin:0 0 13px;color:#3c4d45}
+  .checklist .v{flex:0 0 22px;width:22px;height:22px;border-radius:50%;background:var(--green-soft);color:var(--green);display:grid;place-items:center;font-size:12px;font-weight:900;margin-top:2px}
+  .offres{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+  .offre{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;display:flex;flex-direction:column;position:relative}
+  .offre.populaire{border:2px solid var(--green);box-shadow:0 28px 60px -34px rgba(14,107,78,.4)}
+  .offre .etiquette{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--green);color:#fff;font-size:11.5px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;padding:6px 14px;border-radius:999px;white-space:nowrap}
+  .offre h3{margin:0 0 4px;font-size:18px}
+  .offre .prix{font-size:40px;font-weight:850;letter-spacing:-1.6px;margin:8px 0 2px}
+  .offre .pour{font-size:14px;color:var(--muted);margin:0 0 16px}
+  .offre ul{list-style:none;padding:0;margin:0 0 22px;font-size:14.5px;color:#3c4d45}
+  .offre li{padding:6px 0 6px 24px;position:relative}
+  .offre li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:900}
+  .offre .btn{margin-top:auto}
+  .paiement-note{text-align:center;font-size:13.5px;color:var(--muted);margin-top:18px}
+  .garanties{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+  .garantie{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+  .garantie b{display:block;margin-bottom:4px}
+  .garantie span{font-size:14px;color:#4a5b53}
+  details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:10px}
+  summary{font-weight:800;cursor:pointer;list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";float:right;color:var(--green);font-weight:900}
+  details[open] summary::after{content:"–"}
+  details p{margin:12px 0 0;color:#43554c}
+  .final{background:linear-gradient(135deg,#0e6b4e,#11906a);color:#fff;border-radius:26px;padding:52px 44px;display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
+  .final h2{color:#fff;margin:0 0 8px}
+  .final p{color:#d8f3e6;margin:0;max-width:560px}
+  .final .btn-p{background:#fff;color:#0b5a41}
+  .final .btn-o{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+  footer{background:#0f231c;color:#c9dcd3;margin-top:70px;padding:44px 0 34px;font-size:13.5px}
+  footer a{color:#a7e8c9}
+  footer .grille{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:30px}
+  footer b{color:#fff}
+  footer .petit{margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);color:#93b0a3;font-size:12.5px;line-height:1.65}
+  .barre-mobile{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);padding:10px 16px;display:none;gap:10px;align-items:center;justify-content:space-between;z-index:60;box-shadow:0 -10px 30px -20px rgba(0,0,0,.25)}
+  .barre-mobile span{font-size:13.5px;font-weight:800}
+  @media(max-width:960px){
+    .hero-grille,.exemple{grid-template-columns:1fr}
+    .univers{grid-template-columns:1fr;gap:26px;padding:36px 0}
+    .univers.inverse .txt,.univers.inverse .img{order:unset}
+    .visuel img{height:320px}
+    .offres{grid-template-columns:1fr}
+    .garanties{grid-template-columns:1fr}
+    .bande .wrap{grid-template-columns:1fr 1fr}
+    .bande .cell{border-left:0;padding:10px 6px}
+    footer .grille{grid-template-columns:1fr}
+    .barre-mobile{display:flex}
+    body{padding-bottom:64px}
+    .carte-flottante{position:relative;left:0;right:0;bottom:0;margin:-44px 16px 0;min-width:0}
+  }
+  @media(max-width:720px){
+    .wrap{padding:0 18px}
+    nav .liens{display:none}
+    nav .wrap{padding:12px 18px}
+    header.hero{padding:40px 0 22px}
+    h1{letter-spacing:-1px}
+    .chapeau{font-size:17px}
+    section{padding:46px 0}
+    .sous{font-size:16.5px;margin-bottom:24px}
+    .visuel img{height:260px;border-radius:20px}
+    .univers .img img{height:250px;border-radius:16px}
+    .trust .wrap{gap:10px;font-size:11.5px;padding:8px 14px}
+    .trust span:nth-child(3){display:none}
+    .offre{padding:24px 20px}
+    .offre .prix{font-size:34px}
+    .final{padding:34px 22px;border-radius:20px}
+    .final .actions{width:100%}
+    .final .btn{flex:1 1 100%;justify-content:center}
+    .data{gap:18px}
+    .data b{font-size:20px}
+    .micro-preuve{gap:10px;font-size:12.5px}
+    .compare th,.compare td{padding:13px 14px;font-size:14px}
+    .apercu{padding:20px}
+    .adn{height:64px}
+    footer{padding:34px 0 26px}
+  }
+  @media(max-width:480px){
+    .actions{flex-direction:column;align-items:stretch}
+    .actions .btn{width:100%;justify-content:center}
+    .bande b{font-size:26px}
+    .bande span{font-size:12px}
+    h2{font-size:26px}
+    .univers h3{font-size:22px}
+    .hero-grille{gap:26px}
+  }
 </style>
 </head>
 <body>
-<div class="wrap">
 
-<nav>
-  <span class="brand">CFT</span>
-  <span class="pill">Unité de recherche génétique</span>
-  <span class="sep">|</span>
-  <a href="https://cryptofuturetech.org/">Crypto Future Tech</a>
-  <a href="https://cryptofuturetech.org/catalogue.html">Catalogue</a>
-  <a href="https://cryptofuturetech.org/audit.html">Audit</a>
-  <a href="mailto:micke.entreprise@gmail.com?subject=GeneProof%20%E2%80%94%20demande">Contact</a>
-</nav>
+<div class="trust"><div class="wrap">
+  <span><i class="dot"></i>Sources publiques : OpenGenes, PubMed, DOI</span>
+  <span><i class="dot"></i>Chaque chiffre vérifiable</span>
+  <span><i class="dot"></i>Livraison 48 h</span>
+  <span><i class="dot"></i>Paiement PayPal</span>
+</div></div>
 
-<header>
-  <div class="kicker">GeneProof · recherche génétique</div>
-  <h1>La longévité, gène par gène.<br><em>Des preuves comptées, sourcées, vérifiables.</em></h1>
-  <p class="lead">
-    Chaque fiche GeneProof rassemble ce que la littérature publique dit d'un gène : combien
-    d'expériences de durée de vie ont été publiées, dans quels organismes, avec quel effet,
-    quels hallmarks du vieillissement, et quelles associations génétiques humaines.
-    Aucune promesse. Aucune prédiction individuelle. Que des comptages et des références.
+<nav><div class="wrap">
+  <a class="marque" href="https://cryptofuturetech.org/"><span class="logo">π</span> GeneProof</a>
+  <div class="liens">
+    <a href="#univers">Les 5 univers</a>
+    <a href="#exemple">Une fiche</a>
+    <a href="#offres">Tarifs</a>
+    <a href="#faq">Questions</a>
+    <a href="https://cryptofuturetech.org/">Crypto Future Tech</a>
+  </div>
+  <a class="btn btn-p btn-sm" href="https://www.paypal.com/ncp/payment/PLB-MBCNYC7SBK48">Commander 19 €</a>
+</div></nav>
+
+<header class="hero"><div class="wrap hero-grille">
+  <div>
+    <span class="kicker">Recherche génétique appliquée à la longévité</span>
+    <h1>La longévité, décryptée en <em>5 univers</em>.</h1>
+    <p class="chapeau">
+      Cinq voies biologiques du vieillissement — NAD⁺, autophagie, sénescence, antioxydants,
+      signalisation mTOR — avec, pour chacune, les gènes qui la portent et les preuves publiées.
+      Une fiche claire, sourcée, livrée en 48 h.
+    </p>
+    <div class="actions">
+      <a class="btn btn-p" href="https://www.paypal.com/ncp/payment/PLB-MBCNYC7SBK48">Commander une fiche — 19 €</a>
+      <a class="btn btn-o" href="#exemple">Voir un exemple : FOXO3</a>
+    </div>
+    <div class="micro-preuve">
+      <span><b>247</b> gènes</span><span><b>1 972</b> expériences de durée de vie</span><span><b>367</b> études sourcées</span>
+    </div>
+  </div>
+  <div class="visuel">
+    <img src="img/lab-pipette.jpg" alt="Analyse en laboratoire : pipetage d'échantillons">
+    <div class="carte-flottante">
+      <div class="gene">FOXO3</div>
+      <div class="chiffre">64<span style="font-size:16px;color:var(--muted)"> expériences</span></div>
+      <div class="note">28 associations humaines · l'un des gènes les plus documentés</div>
+    </div>
+  </div>
+</div></header>
+
+<div class="adn" role="img" aria-label="Bandeau ADN"></div>
+
+<div class="bande"><div class="wrap">
+  <div class="cell"><b>247</b><span>gènes documentés</span></div>
+  <div class="cell"><b>1 972</b><span>expériences de durée de vie</span></div>
+  <div class="cell"><b>677</b><span>associations génétiques humaines</span></div>
+  <div class="cell"><b>367</b><span>études avec DOI</span></div>
+</div></div>
+
+<section id="univers"><div class="wrap">
+  <p class="sur-titre">Le décryptage</p>
+  <h2>Cinq univers, une seule question : que dit la littérature ?</h2>
+  <p class="sous">
+    Les slogans promettent « une molécule ». Les données, elles, parlent de voies biologiques.
+    Chaque fiche GeneProof plonge dans un univers : les gènes, les expériences, les limites.
   </p>
-  <div class="cta">
-    <a class="btn p" href="https://www.paypal.com/ncp/payment/PLB-MBCNYC7SBK48">Commander une fiche — 19 €</a>
-    <a class="btn" href="./fiches/FOXO3.html">Voir un exemple : FOXO3</a>
-  </div>
-</header>
 
-<section>
-  <h2>Les huit gènes de la série de lancement</h2>
-  <p class="sub">Chiffres réels, interrogés dans la base OpenGenes le 2 décembre 2026. Cliquez pour la fiche complète.</p>
-  <table>
-    <thead><tr><th>Gène</th><th>Expériences de durée de vie</th><th>Associations humaines</th><th>Lecture</th></tr></thead>
-    <tbody>
-      <tr><td><a href="./fiches/FOXO3.html"><b>FOXO3</b></a></td><td class="ok"><b>64</b></td><td class="ok"><b>28</b></td><td>le gène le plus documenté de la série : 35 expériences positives, 28 associations humaines</td></tr>
-      <tr><td><a href="./fiches/SIRT1.html"><b>SIRT1</b></a></td><td class="ok"><b>72</b></td><td><b>4</b></td><td>72 expériences, mais effet bidirectionnel (42 positives / 22 négatives)</td></tr>
-      <tr><td><a href="./fiches/IGF1R.html"><b>IGF1R</b></a></td><td class="ok"><b>58</b></td><td><b>5</b></td><td>47 expériences positives — l'axe IGF-1, cible historique de la restriction calorique</td></tr>
-      <tr><td><a href="./fiches/TP53.html"><b>TP53</b></a></td><td class="ok"><b>51</b></td><td><b>5</b></td><td>28 positives / 20 négatives : le gène « à double tranchant » (cancer vs vieillissement)</td></tr>
-      <tr><td><a href="./fiches/GCLC.html"><b>GCLC</b></a></td><td class="ok"><b>34</b></td><td><b>0</b></td><td>27 positives — la défense antioxydante (glutathion), proche de l'axe NRF2</td></tr>
-      <tr><td><a href="./fiches/MTOR.html"><b>MTOR</b></a></td><td class="ok"><b>12</b></td><td><b>0</b></td><td>11 expériences positives — la cible de la rapamycine, peu de données humaines</td></tr>
-      <tr><td><a href="./fiches/NFE2L2.html"><b>NFE2L2</b></a></td><td class="zero"><b>0</b></td><td><b>0</b></td><td>aucune expérience de durée de vie publiée ; documenté comme mécanisme (hallmarks)</td></tr>
-      <tr><td><a href="./fiches/KEAP1.html"><b>KEAP1</b></a></td><td class="zero"><b>0</b></td><td><b>0</b></td><td>absent de la base : l'absence de donnée est une donnée</td></tr>
-    </tbody>
-  </table>
-</section>
-
-<section>
-  <h2>Méthode — trois couches, toutes publiques</h2>
-  <p class="sub">Rien d'inventé : chaque chiffre d'une fiche est rattaché à une source consultable.</p>
-  <div class="grid">
-    <div class="card">
-      <h3>1 · Preuves de longévité — OpenGenes</h3>
-      <p>Expériences de durée de vie (organisme, effet, pourcentage, DOI), hallmarks du
-      vieillissement, critères, associations génétiques humaines. Base interrogée localement,
-      version datée sur chaque fiche.</p>
+  <div class="univers u1">
+    <div class="txt">
+      <span class="badge">Univers 01 · Énergie cellulaire</span>
+      <h3>NAD⁺ et sirtuines — le carburant du métabolisme</h3>
+      <p>
+        La nicotinamide riboside (NR) et le NMN alimentent le pool de NAD⁺. L'univers sirtuines
+        relie ce pool à la régulation métabolique. Mais les données de durée de vie sont plus
+        contrastées qu'on ne le raconte : dans l'étude SRN-901 elle-même, la NR seule n'a pas
+        prolongé la médiane (et tendait même à la réduire, sans significativité).
+      </p>
+      <div class="genes"><span class="gene-chip"><b>SIRT1</b></span><span class="gene-chip">SIRT6</span><span class="gene-chip">PARP1</span><span class="gene-chip">NAMPT</span></div>
+      <div class="data">
+        <div><b>72</b>expériences · SIRT1</div>
+        <div><b>4</b>associations humaines</div>
+        <div><b>42/22</b>positives / négatives</div>
+      </div>
+      <a class="btn btn-o btn-sm" href="fiches/SIRT1.html">Voir la fiche SIRT1 →</a>
+      <a class="btn btn-p btn-sm" href="https://www.paypal.com/ncp/payment/PLB-MBCNYC7SBK48">Commander — 19 €</a>
     </div>
-    <div class="card">
-      <h3>2 · Structure — Atomica</h3>
-      <p>Quand une structure du gène existe dans le jeu ATOMICA (120 structures, KEAP1/NRF2,
-      FOXO3, APOE, SOX2…), la fiche renvoie aux résidus critiques et aux commandes PyMOL —
-      pour regarder où se joue l'interaction.</p>
-    </div>
-    <div class="card">
-      <h3>3 · Vieillissement transcriptionnel — C2S <span class="pill">bientôt</span></h3>
-      <p>Lecture du modèle C2S (prédiction d'âge à partir d'une phrase cellulaire) : à terme,
-      une fiche pourra indiquer l'effet <em>prédit</em> d'une perturbation sur l'âge
-      transcriptionnel — en le présentant comme un modèle, jamais comme une mesure.</p>
+    <div class="img">
+      <img src="img/mitochondria.jpg" alt="Mitochondrie — énergie cellulaire" loading="lazy">
+      <div class="legende">Mitochondrie. Image CC0 / domaine public.</div>
     </div>
   </div>
-</section>
 
-<section>
-  <h2>Le pont que personne ne publie</h2>
-  <p class="sub">
-    Les horloges de vieillissement existent par dizaines. Les modèles de perturbation aussi.
-    Ce qui n'existe pas publiquement, c'est le lien entre les deux : <b>un knockout en
-    simulation → un changement d'âge prédit → agrégé par hallmark du vieillissement</b>.
-    C'est exactement ce que construit cette unité — et ce sera documenté, contrôlé
-    (gènes aléatoires, gènes de ménage, ordre des gènes) et publié en open source.
-  </p>
-</section>
-
-<section>
-  <h2>Tarifs</h2>
-  <div class="prices">
-    <div class="price">
-      <span class="pill">à l'unité</span>
-      <div class="num">19 €</div>
-      <b>Une fiche GeneProof</b>
-      <ul><li>1 gène, toutes les preuves publiques</li><li>Hallmarks + associations + références</li><li>Rendue en 48 h</li><li>PDF + page web</li></ul>
-      <p style="margin:14px 0 0"><a class="btn p" href="https://www.paypal.com/ncp/payment/PLB-MBCNYC7SBK48">Payer 19 €</a></p>
+  <div class="univers u2 inverse">
+    <div class="txt">
+      <span class="badge">Univers 02 · Recyclage cellulaire</span>
+      <h3>Autophagie et mitophagie — nettoyer pour durer</h3>
+      <p>
+        L'urolithine A stimule la mitophagie ; l'inhibition de mTOR déclenche l'autophagie.
+        C'est l'axe le plus solide du cocktail SRN-901 sur le plan mécanistique — et pourtant
+        la rapamycine, contrôle interne de l'étude, ne fait que +6,7 % en durée totale.
+      </p>
+      <div class="genes"><span class="gene-chip"><b>MTOR</b></span><span class="gene-chip">ATG5</span><span class="gene-chip">BECN1</span><span class="gene-chip">MAP1LC3B</span></div>
+      <div class="data">
+        <div><b>12</b>expériences · MTOR</div>
+        <div><b>11/12</b>positives</div>
+        <div><b>0</b>association humaine</div>
+      </div>
+      <a class="btn btn-o btn-sm" href="fiches/MTOR.html">Voir la fiche MTOR →</a>
+      <a class="btn btn-p btn-sm" href="https://www.paypal.com/ncp/payment/PLB-MBCNYC7SBK48">Commander — 19 €</a>
     </div>
-    <div class="price">
-      <span class="pill">le plus demandé</span>
-      <div class="num">69 €</div>
-      <b>Pack de 5 gènes</b>
-      <ul><li>5 fiches au choix</li><li>Tableau comparatif des preuves</li><li>Synthèse des axes (mTOR, IGF-1, NRF2, sirtuines…)</li><li>Rendu en 48 h</li></ul>
-      <p style="margin:14px 0 0"><a class="btn p" href="https://www.paypal.com/ncp/payment/PLB-WR5D72MWBCWU">Payer 69 €</a></p>
-    </div>
-    <div class="price">
-      <span class="pill">analyse</span>
-      <div class="num">149 €</div>
-      <b>Rapport complet</b>
-      <ul><li>10 gènes + analyse structurelle</li><li>Lecture des voies (hallmarks)</li><li>Limites et biais documentés</li><li>Appel de 30 min</li></ul>
-      <p style="margin:14px 0 0"><a class="btn p" href="https://www.paypal.com/ncp/payment/PLB-X6AWN3PWLBD9">Payer 149 €</a></p>
+    <div class="img">
+      <img src="img/cells.jpg" alt="Cellules — illustration scientifique" loading="lazy">
+      <div class="legende">Cellules. Image domaine public.</div>
     </div>
   </div>
-  <p class="sub" style="margin-top:18px">Paiement par email, facture fournie. Aucun abonnement.</p>
-</section>
 
-<section>
-  <h2>Ce que je ne fais pas</h2>
-  <div class="grid">
-    <div class="card"><h3>Pas de conseil médical</h3><p>GeneProof est de la recherche documentaire. Aucune fiche ne remplace un médecin ou un conseil génétique.</p></div>
-    <div class="card"><h3>Pas de prédiction individuelle</h3><p>Les fiches portent sur des gènes et des publications, pas sur votre génome ni votre santé.</p></div>
-    <div class="card"><h3>Pas de promesse de longévité</h3><p>Aucun produit de cette unité ne promet de vivre plus longtemps. Les données sont ce qu'elles sont.</p></div>
-    <div class="card"><h3>Pas de données inventées</h3><p>Chaque chiffre renvoie à OpenGenes ou à une publication avec DOI. Une case vide est une absence de donnée.</p></div>
+  <div class="univers u3">
+    <div class="txt">
+      <span class="badge">Univers 03 · Sénescence et inflammation</span>
+      <h3>Cellules sénescentes, inflammation chronique</h3>
+      <p>
+        La quercétine, flavonoïde anti-inflammatoire, est la brique « senolytique » du mélange.
+        Les gènes de la sénescence sont parmi les mieux documentés de la base — et parmi les
+        plus ambivalents : TP53 protège du cancer mais peut accélérer le vieillissement.
+      </p>
+      <div class="genes"><span class="gene-chip"><b>TP53</b></span><span class="gene-chip">CDKN2A</span><span class="gene-chip">IL6</span><span class="gene-chip">CXCL1</span></div>
+      <div class="data">
+        <div><b>51</b>expériences · TP53</div>
+        <div><b>5</b>associations humaines</div>
+        <div><b>28/20</b>positives / négatives</div>
+      </div>
+      <a class="btn btn-o btn-sm" href="fiches/TP53.html">Voir la fiche TP53 →</a>
+      <a class="btn btn-p btn-sm" href="https://www.paypal.com/ncp/payment/PLB-MBCNYC7SBK48">Commander — 19 €</a>
+    </div>
+    <div class="img">
+      <img src="img/lab-microscope.jpg" alt="Microscope — observation cellulaire" loading="lazy">
+      <div class="legende">Microscope. Image domaine public.</div>
+    </div>
   </div>
-</section>
 
-<section>
-  <h2>Commander</h2>
-  <p class="sub">Un gène en tête, une question précise, ou un axe à explorer ? Réponse le jour même.</p>
-  <div class="cta">
-    <a class="btn p" href="https://www.paypal.com/ncp/payment/PLB-MBCNYC7SBK48">Fiche — 19 €</a>
-    <a class="btn p" href="https://www.paypal.com/ncp/payment/PLB-WR5D72MWBCWU">Pack 5 gènes — 69 €</a>
-    <a class="btn p" href="https://www.paypal.com/ncp/payment/PLB-X6AWN3PWLBD9">Rapport — 149 €</a>
-    <a class="btn" href="mailto:micke.entreprise@gmail.com?subject=GeneProof%20%E2%80%94%20commande&body=G%C3%A8ne(s)%20souhait%C3%A9(s)%20%3A%20%0AQuestion%20%3A%20">Écrire — micke.entreprise@gmail.com</a>
-    <a class="btn" href="https://cryptofuturetech.org/">Retour au site principal</a>
+  <div class="univers u4 inverse">
+    <div class="txt">
+      <span class="badge">Univers 04 · Défense antioxydante</span>
+      <h3>NRF2, glutathion, acide α-lipoïque</h3>
+      <p>
+        L'acide α-lipoïque est un antioxydant mitochondrial. Son univers, c'est NRF2 (NFE2L2) :
+        présent dans les hallmarks, mais <b>zéro expérience de durée de vie</b> dans OpenGenes.
+        Un bon exemple de ce qu'une fiche doit dire clairement : « aucune donnée » n'est pas
+        « pas d'effet ».
+      </p>
+      <div class="genes"><span class="gene-chip"><b>NFE2L2</b></span><span class="gene-chip"><b>GCLC</b></span><span class="gene-chip">TXN</span><span class="gene-chip">SQSTM1</span></div>
+      <div class="data">
+        <div><b>0</b>expérience · NRF2</div>
+        <div><b>34</b>expériences · GCLC</div>
+        <div><b>5</b>hallmarks · NRF2</div>
+      </div>
+      <a class="btn btn-o btn-sm" href="fiches/NFE2L2.html">Voir la fiche NRF2 →</a>
+      <a class="btn btn-p btn-sm" href="https://www.paypal.com/ncp/payment/PLB-MBCNYC7SBK48">Commander — 19 €</a>
+    </div>
+    <div class="img">
+      <img src="img/molecule.jpg" alt="Modèle moléculaire — chimie" loading="lazy">
+      <div class="legende">Modèle moléculaire. Image CC0.</div>
+    </div>
   </div>
-</section>
 
-<footer>
-  <b>Crypto Future Tech · Unité de recherche génétique</b> · Genève · Edmond Mickael ·
-  raison individuelle CH-660.6.918.025-9<br>
-  Sources : OpenGenes (longevity-genie/bio-mcp-data) · Atomica (longevity-genie/atomica_longevity_proteins) ·
-  modèle C2S-Scale-Gemma-2-27B. Documentation de recherche, pas un dispositif médical.
-</footer>
+  <div class="univers u5">
+    <div class="txt">
+      <span class="badge">Univers 05 · Signalisation</span>
+      <h3>PI3K/Akt/mTOR — la voie du « composant mystère »</h3>
+      <p>
+        Le cinquième composant, SRN-820, est décrit comme un « modulateur de la voie
+        PI3K/Akt/mTOR ». Son univers est le plus documenté : IGF1R, 58 expériences de durée
+        de vie et 5 associations humaines. C'est aussi le composant dont la structure n'a
+        jamais été publiée.
+      </p>
+      <div class="genes"><span class="gene-chip"><b>IGF1R</b></span><span class="gene-chip"><b>MTOR</b></span><span class="gene-chip">PIK3CA</span><span class="gene-chip">AKT1</span></div>
+      <div class="data">
+        <div><b>58</b>expériences · IGF1R</div>
+        <div><b>5</b>associations humaines</div>
+        <div><b>0</b>structure publiée · SRN-820</div>
+      </div>
+      <a class="btn btn-o btn-sm" href="fiches/IGF1R.html">Voir la fiche IGF1R →</a>
+      <a class="btn btn-p btn-sm" href="https://www.paypal.com/ncp/payment/PLB-MBCNYC7SBK48">Commander — 19 €</a>
+    </div>
+    <div class="img">
+      <img src="img/health-medicine.jpg" alt="Recherche médicale" loading="lazy">
+      <div class="legende">Recherche médicale. Image domaine public.</div>
+    </div>
+  </div>
+</div></section>
 
+<section id="exemple" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap exemple">
+  <div>
+    <p class="sur-titre">Ce que vous recevez</p>
+    <h2>Une fiche, c'est quatre blocs — pas une promesse.</h2>
+    <ul class="checklist">
+      <li><span class="v">1</span><div><b>Les preuves de longévité.</b> Nombre d'expériences, organismes, effet, pourcentage, DOI.</div></li>
+      <li><span class="v">2</span><div><b>Les hallmarks du vieillissement.</b> Quels mécanismes sont documentés pour ce gène, et lesquels ne le sont pas.</div></li>
+      <li><span class="v">3</span><div><b>Les associations humaines.</b> Polymorphismes étudiés, études — sans jamais prétendre prédire votre génome.</div></li>
+      <li><span class="v">4</span><div><b>Les limites.</b> Ce que les données ne disent pas. C'est écrit noir sur blanc.</div></li>
+    </ul>
+    <div class="actions" style="margin-top:22px">
+      <a class="btn btn-p" href="https://www.paypal.com/ncp/payment/PLB-MBCNYC7SBK48">Commander ma fiche — 19 €</a>
+      <a class="btn btn-o" href="fiches/FOXO3.html">Ouvrir l'exemple FOXO3</a>
+    </div>
+  </div>
+  <div class="apercu">
+    <div class="entete"><div><b>FOXO3</b><div style="font-size:13px;color:var(--muted)">Fiche GeneProof · exemple</div></div><span class="pill">Publiée</span></div>
+    <table>
+      <tr><td>Expériences de durée de vie</td><td>64</td></tr>
+      <tr><td>Effet positif documenté</td><td>35 / 64</td></tr>
+      <tr><td>Associations humaines</td><td>28</td></tr>
+      <tr><td>Hallmarks documentés</td><td>1 catégorie</td></tr>
+      <tr><td>Critères de vieillissement</td><td>6</td></tr>
+      <tr><td>Organismes modèles</td><td>5+</td></tr>
+      <tr><td>Source</td><td>OpenGenes</td></tr>
+    </table>
+    <p style="font-size:12.5px;color:var(--muted);margin:14px 0 0">Extrait réel de la base, interrogeable publiquement. La fiche complète ajoute les références, les limites et la lecture par hallmark.</p>
+  </div>
+</div></section>
+
+<section id="pourquoi"><div class="wrap">
+  <p class="sur-titre">Pourquoi GeneProof</p>
+  <h2>Une réponse d'IA, c'est rapide. Une fiche sourcée, c'est vérifiable.</h2>
+  <div class="compare">
+    <table>
+      <thead><tr><th></th><th>Recherche Google</th><th>Réponse d'IA générique</th><th style="color:var(--green)">Fiche GeneProof</th></tr></thead>
+      <tbody>
+        <tr><td>Nombre d'expériences comptées</td><td class="non">non</td><td class="non">rarement</td><td class="oui">oui, chiffré</td></tr>
+        <tr><td>Références DOI</td><td class="non">au hasard</td><td class="non">souvent inventées</td><td class="oui">liste vérifiable</td></tr>
+        <tr><td>Ce qui n'est pas documenté</td><td class="non">invisible</td><td class="non">omis</td><td class="oui">écrit noir sur blanc</td></tr>
+        <tr><td>Lecture par mécanisme (hallmarks)</td><td class="non">non</td><td class="non">non</td><td class="oui">oui</td></tr>
+        <tr><td>Format</td><td class="non">pages éparses</td><td class="non">chat</td><td class="oui">PDF + page web, 48 h</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div></section>
+
+<section id="offres"><div class="wrap">
+  <p class="sur-titre">Tarifs</p>
+  <h2>Choisissez votre profondeur</h2>
+  <p class="sous">Prix fermes. Paiement PayPal. Livraison en 48 h ouvrées, par email.</p>
+  <div class="offres">
+    <div class="offre">
+      <h3>Fiche à l'unité</h3>
+      <div class="prix">19 €</div>
+      <p class="pour">Pour creuser un gène précis.</p>
+      <ul>
+        <li>1 gène, tous les blocs</li>
+        <li>Références DOI incluses</li>
+        <li>PDF + page web</li>
+        <li>Livrée en 48 h</li>
+      </ul>
+      <a class="btn btn-p" href="https://www.paypal.com/ncp/payment/PLB-MBCNYC7SBK48">Payer 19 €</a>
+    </div>
+    <div class="offre populaire">
+      <span class="etiquette">Le plus choisi</span>
+      <h3>Pack 5 gènes</h3>
+      <div class="prix">69 €</div>
+      <p class="pour">Pour couvrir une voie entière (mTOR, NAD⁺, sénescence…).</p>
+      <ul>
+        <li>5 fiches au choix</li>
+        <li>Tableau comparatif</li>
+        <li>Synthèse des axes</li>
+        <li>Livré en 48 h</li>
+      </ul>
+      <a class="btn btn-p" href="https://www.paypal.com/ncp/payment/PLB-WR5D72MWBCWU">Payer 69 €</a>
+    </div>
+    <div class="offre">
+      <h3>Rapport complet</h3>
+      <div class="prix">149 €</div>
+      <p class="pour">Pour décider d'une stratégie de longévité.</p>
+      <ul>
+        <li>10 gènes analysés</li>
+        <li>Lecture des voies</li>
+        <li>Limites et biais documentés</li>
+        <li>Appel de 30 minutes</li>
+      </ul>
+      <a class="btn btn-p" href="https://www.paypal.com/ncp/payment/PLB-X6AWN3PWLBD9">Payer 149 €</a>
+    </div>
+  </div>
+  <p class="paiement-note">Paiement sécurisé par PayPal · Facture fournie · Aucun abonnement.</p>
+  <div class="garanties">
+    <div class="garantie"><b>Transparence totale</b><span>Chaque fiche indique ses sources et ses limites. Si la donnée manque, c'est écrit.</span></div>
+    <div class="garantie"><b>Zéro promesse</b><span>Pas de « vivre plus longtemps ». Des comptages, des références, une lecture critique.</span></div>
+    <div class="garantie"><b>Délai tenu</b><span>48 h ouvrées. Si un retard est prévisible, vous êtes prévenu avant le paiement.</span></div>
+  </div>
+</div></section>
+
+<section id="faq" style="background:#fff;border-top:1px solid var(--line)"><div class="wrap">
+  <p class="sur-titre">Questions fréquentes</p>
+  <h2>Ce que les gens demandent avant de commander</h2>
+  <details open><summary>Est-ce un test ADN ?</summary><p>Non. GeneProof ne lit pas votre génome. Chaque fiche porte sur un <b>gène</b> et sur les publications qui l'étudient — pas sur votre santé individuelle.</p></details>
+  <details><summary>Est-ce un avis médical ?</summary><p>Non. C'est de la documentation de recherche. Rien dans une fiche ne remplace un médecin ou un conseil génétique.</p></details>
+  <details><summary>Pourquoi 19 € pour une fiche ?</summary><p>Parce que l'assemblage prend du temps : lecture des études, vérification des chiffres, rédaction des limites. La fiche est livrée en PDF et en page web consultable.</p></details>
+  <details><summary>Et si mon gène n'est pas dans la base ?</summary><p>Vous le voyez avant de payer : la base OpenGenes est publique et nous indiquons ce qui existe. Une fiche sans donnée est une information en soi — et c'est écrit.</p></details>
+  <details><summary>Comment sont choisies les sources ?</summary><p>Base OpenGenes (bio-mcp-data), PubMed, Europe PMC, Crossref. Chaque chiffre d'une fiche renvoie à une source consultable.</p></details>
+  <details><summary>Les suppléments de l'étude SRN-901 sont-ils inclus ?</summary><p>Non — aucun complément n'est vendu ici. Les fiches expliquent ce que la littérature dit des gènes et mécanismes concernés, y compris les limites de l'étude.</p></details>
+</div></section>
+
+<section><div class="wrap">
+  <div class="final">
+    <div>
+      <h2>Votre fiche, prête dans 48 h.</h2>
+      <p>Choisissez un gène, ou laissez-vous guider : nous vous dirons honnêtement ce que la littérature contient — et ce qu'elle ne contient pas.</p>
+    </div>
+    <div class="actions">
+      <a class="btn btn-p" href="https://www.paypal.com/ncp/payment/PLB-MBCNYC7SBK48">Commander — 19 €</a>
+      <a class="btn btn-o" href="mailto:micke.entreprise@gmail.com?subject=GeneProof%20%E2%80%94%20question">Poser une question</a>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="grille">
+    <div>
+      <b>Crypto Future Tech · Unité de recherche génétique</b><br>
+      Genève · Edmond Mickael · raison individuelle CH-660.6.918.025-9<br>
+      <a href="https://cryptofuturetech.org/">cryptofuturetech.org</a> · <a href="mailto:micke.entreprise@gmail.com">micke.entreprise@gmail.com</a>
+    </div>
+    <div>
+      <b>Sources</b><br>
+      OpenGenes (bio-mcp-data)<br>
+      PubMed · Europe PMC · Crossref<br>
+      Atomica (structures)<br>
+      Modèle C2S (lecture transcriptomique)
+    </div>
+    <div>
+      <b>Cadre</b><br>
+      Documentation de recherche<br>
+      Pas un dispositif médical<br>
+      Aucune promesse de longévité<br>
+      Paiement PayPal · facture fournie
+    </div>
+  </div>
+  <div class="petit">
+    Images : Wikimedia Commons, Flickr (NIH, CDC, USDA), Rawpixel, StockSnap — licences CC0 ou domaine public.
+    Crédits complets dans <a href="img-credits.json">img-credits.json</a>.
+    Les chiffres affichés sont interrogés dans la base OpenGenes ; ils sont vérifiables et datés.
+    Cette page ne constitue ni un conseil médical, ni une prédiction individuelle.
+  </div>
+</div></footer>
+
+<div class="barre-mobile">
+  <span>Fiche GeneProof — 19 €</span>
+  <a class="btn btn-p btn-sm" href="https://www.paypal.com/ncp/payment/PLB-MBCNYC7SBK48">Commander</a>
 </div>
+
 </body>
 </html>

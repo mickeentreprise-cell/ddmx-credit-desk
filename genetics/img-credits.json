@@ -1,0 +1,58 @@
+{
+ "hero-dna": {
+  "fichier": "hero-dna.jpg",
+  "url_source": "https://upload.wikimedia.org/wikipedia/commons/c/c7/DNA-Helix-Rendering_20220603.png",
+  "titre": "DNA-Helix-Rendering 20220603",
+  "createur": "PantheraLeo1359531",
+  "licence": "cc0 1.0",
+  "taille": 80900
+ },
+ "lab-microscope": {
+  "fichier": "lab-microscope.jpg",
+  "url_source": "https://live.staticflickr.com/3816/10731246075_c38d3d1722_b.jpg",
+  "titre": "Project 365 #311: 071113 Through The Looking Glass",
+  "createur": "comedy_nose",
+  "licence": "pdm 1.0",
+  "taille": 59019
+ },
+ "molecule": {
+  "fichier": "molecule.jpg",
+  "url_source": "https://live.staticflickr.com/7730/18242409658_08111dfed1_b.jpg",
+  "titre": "overman_111024_01_msk_hr2400x1600.jpg",
+  "createur": "uci_innovation",
+  "licence": "cc0 1.0",
+  "taille": 88641
+ },
+ "lab-pipette": {
+  "fichier": "lab-pipette.jpg",
+  "url_source": "https://images.rawpixel.com/image_1300/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA0L2ZsMzMyOTM1MTU4NTgtaW1hZ2Uta3A0dnk0MnkuanBn.jpg",
+  "titre": "Pacific Northwestern National Laboratory scientist",
+  "createur": "U.S. Department of Energy",
+  "licence": "cc0 1.0",
+  "taille": 103482
+ },
+ "health-medicine": {
+  "fichier": "health-medicine.jpg",
+  "url_source": "https://live.staticflickr.com/3671/10764768245_be183cb488_b.jpg",
+  "titre": "20131106-OSEC-LSC-0524",
+  "createur": "USDAgov",
+  "licence": "pdm 1.0",
+  "taille": 111936
+ },
+ "mitochondria": {
+  "fichier": "mitochondria.jpg",
+  "url_source": "https://upload.wikimedia.org/wikipedia/commons/3/31/Mitochondria_cell_division.jpg",
+  "titre": "Mitochondria cell division",
+  "createur": "Pradana Aumars",
+  "licence": "cc0 1.0",
+  "taille": 170261
+ },
+ "cells": {
+  "fichier": "cells.jpg",
+  "url_source": "https://live.staticflickr.com/7022/6441473915_cd806cf33e_b.jpg",
+  "titre": "n47_w1150",
+  "createur": "BioDivLibrary",
+  "licence": "pdm 1.0",
+  "taille": 153106
+ }
+}
