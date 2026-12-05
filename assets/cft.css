@@ -1,0 +1,248 @@
+/* ==========================================================================
+   Crypto Future Tech — habillage commun (2026)
+   S'applique par-dessus les styles de page : typographie, cartes, boutons,
+   étapes, tableaux, bandeaux. Aucune dépendance, aucun script.
+   ========================================================================== */
+
+:root{
+  --cft-fond:#08090d;
+  --cft-fond2:#0b0e14;
+  --cft-carte:#11151d;
+  --cft-carte2:#161c26;
+  --cft-bord:#222a38;
+  --cft-bord2:#2d3748;
+  --cft-texte:#eef1f6;
+  --cft-gris:#98a2b3;
+  --cft-gris2:#6b7688;
+  --cft-or:#e0bd7c;
+  --cft-or2:#b08d4a;
+  --cft-vert:#3fb950;
+  --cft-rouge:#e86565;
+  --cft-r:18px;
+  --cft-serif:Georgia,"Times New Roman",serif;
+}
+
+/* ---------- base ---------- */
+html{-webkit-text-size-adjust:100%}
+body.cft-skin{
+  background:var(--cft-fond);
+  color:var(--cft-texte);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Arial,sans-serif;
+  line-height:1.68;
+  -webkit-font-smoothing:antialiased;
+}
+body.cft-skin ::selection{background:rgba(224,189,124,.28);color:#fff}
+body.cft-skin a{color:var(--cft-or)}
+body.cft-skin a:hover{color:#f0d29a}
+
+/* l'ancien fil d'Ariane est remplace par la navigation commune */
+body.cft-skin > .bande,
+body.cft-skin .bande{display:none}
+
+/* l'en-tete commun ne doit pas heriter des styles de <header> de chaque page */
+body.cft-skin header.cft-nav{
+  padding:0 !important;margin:0 !important;max-width:none !important;
+  text-align:left !important;border-radius:0 !important;box-shadow:none !important;
+  background:rgba(8,9,13,.94) !important;
+}
+body.cft-skin header.cft-nav *{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Arial,sans-serif}
+
+/* une seule navigation : celle du haut */
+body.cft-skin nav{display:none !important}
+body.cft-skin .cft-nav .cft-links{display:flex !important}
+body.cft-skin .cft-burger[open] nav{display:flex !important}
+@media(max-width:960px){body.cft-skin .cft-nav .cft-links{display:none !important}}
+
+/* anciennes barres de navigation en dur (div inline ajoutes en 2025-2026) */
+body.cft-skin div[style*="background:#111318"],
+body.cft-skin div[style*="background: #111318"],
+body.cft-skin div[style*="background:#0f1218"]{display:none !important}
+
+/* pages dont le body etait contraint (scanner) */
+body.cft-skin--pleine{max-width:none !important;margin:0 !important;padding:0 !important}
+body.cft-skin--pleine > *{max-width:820px;margin-left:auto;margin-right:auto;
+  padding-left:20px;padding-right:20px;box-sizing:border-box}
+body.cft-skin--pleine > .cft-nav,
+body.cft-skin--pleine > .cft-foot,
+body.cft-skin--pleine > .cft-skip{max-width:none;padding-left:0;padding-right:0}
+body.cft-skin--pleine > h1{margin-top:34px}
+body.cft-skin--pleine > .sous{margin-top:6px}
+body.cft-skin--pleine > div:first-of-type{margin-top:8px}
+
+/* ---------- largeur et rythme ---------- */
+body.cft-skin main,
+body.cft-skin .enveloppe{max-width:920px;margin-left:auto;margin-right:auto}
+
+/* ---------- heros ---------- */
+body.cft-skin header.entete{
+  position:relative;
+  max-width:920px;margin:0 auto;padding:78px 22px 8px;text-align:center;
+}
+body.cft-skin header.entete::before{
+  content:"";position:absolute;inset:-160px -30% auto -30%;height:460px;pointer-events:none;
+  background:radial-gradient(520px 250px at 50% 0%,rgba(224,189,124,.15),transparent 70%);
+}
+body.cft-skin .sur,
+body.cft-skin .surtitre{
+  position:relative;display:inline-block;font-size:11px;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--cft-or);background:rgba(224,189,124,.07);
+  border:1px solid rgba(224,189,124,.22);padding:7px 15px;border-radius:100px;font-weight:600;
+}
+body.cft-skin header.entete h1{
+  position:relative;font-family:var(--cft-serif);font-weight:600;
+  font-size:clamp(32px,5vw,58px);line-height:1.06;letter-spacing:-.025em;margin:22px 0 0;
+}
+body.cft-skin header.entete h1 span,
+body.cft-skin header.entete h1 em{font-style:normal;color:var(--cft-or)}
+body.cft-skin .sous{
+  position:relative;color:var(--cft-gris);font-size:clamp(16px,1.6vw,18.5px);
+  max-width:640px;margin:20px auto 0;
+}
+
+/* ---------- prix et boutons ---------- */
+body.cft-skin .prix{
+  position:relative;display:flex;align-items:center;justify-content:center;
+  gap:22px;flex-wrap:wrap;margin:34px 0 12px;
+}
+body.cft-skin .montant{
+  font-family:var(--cft-serif);font-size:clamp(40px,6vw,60px);line-height:1;
+  color:var(--cft-or);letter-spacing:-.02em;
+}
+body.cft-skin .montant small{display:inline-block;font-family:inherit;font-size:13px;letter-spacing:.02em;
+  color:var(--cft-gris2);font-weight:400;margin-left:10px;vertical-align:middle}
+
+body.cft-skin .bouton,
+body.cft-skin .btn-or,
+body.cft-skin a.bouton{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  background:linear-gradient(180deg,var(--cft-or),var(--cft-or2));color:#0a0b0f !important;
+  font-weight:700;font-size:15.5px;padding:15px 28px;border:0;border-radius:13px;
+  text-decoration:none;cursor:pointer;transition:.18s;box-shadow:0 10px 24px rgba(224,189,124,.14);
+}
+body.cft-skin .bouton:hover,
+body.cft-skin .btn-or:hover{filter:brightness(1.07);transform:translateY(-1px)}
+body.cft-skin .btn,
+body.cft-skin .btn-second,
+body.cft-skin .btn-ligne{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  border:1px solid var(--cft-bord2) !important;background:rgba(255,255,255,.02) !important;
+  color:var(--cft-texte) !important;font-weight:600;font-size:15px;
+  padding:14px 24px;border-radius:13px;text-decoration:none;cursor:pointer;transition:.18s;
+}
+body.cft-skin .btn:hover,
+body.cft-skin .btn-second:hover,
+body.cft-skin .btn-ligne:hover{border-color:var(--cft-or) !important;color:var(--cft-or) !important}
+
+body.cft-skin .note{position:relative;color:var(--cft-gris2);font-size:12.5px;margin-top:14px;text-align:center}
+
+/* ---------- cartes ---------- */
+body.cft-skin .carte,
+body.cft-skin .card,
+body.cft-skin .offre{
+  background:linear-gradient(180deg,rgba(22,28,38,.75),rgba(15,19,26,.75));
+  border:1px solid var(--cft-bord);border-radius:var(--cft-r);
+  padding:26px 28px;margin:20px 0;
+}
+body.cft-skin .carte:hover{border-color:var(--cft-bord2)}
+
+/* ---------- titres de contenu ---------- */
+body.cft-skin main h2,
+body.cft-skin .carte h2{
+  font-family:var(--cft-serif);font-weight:600;font-size:clamp(21px,2.6vw,27px);
+  line-height:1.2;letter-spacing:-.01em;color:var(--cft-texte);margin:0 0 14px;
+}
+body.cft-skin main h2::after,
+body.cft-skin .carte h2::after{
+  content:"";display:block;width:38px;height:2px;margin-top:10px;
+  background:linear-gradient(90deg,var(--cft-or),transparent);
+}
+body.cft-skin main h3{font-size:18px;letter-spacing:-.01em;margin:26px 0 8px;color:var(--cft-texte)}
+
+/* ---------- listes ---------- */
+body.cft-skin main ul,
+body.cft-skin .carte ul{list-style:none;margin:0;padding:0}
+body.cft-skin main ul li,
+body.cft-skin .carte ul li{
+  position:relative;padding:9px 0 9px 26px;color:#d3d9e4;font-size:15px;
+  border-bottom:1px solid rgba(255,255,255,.05);
+}
+body.cft-skin main ul li:last-child,
+body.cft-skin .carte ul li:last-child{border-bottom:0}
+body.cft-skin main ul li::before,
+body.cft-skin .carte ul li::before{
+  content:"";position:absolute;left:2px;top:18px;width:7px;height:7px;border-radius:2px;
+  background:linear-gradient(135deg,var(--cft-or),var(--cft-or2));
+}
+body.cft-skin main ol{padding-left:22px;color:#d3d9e4}
+body.cft-skin main ol li{padding:5px 0;font-size:15px}
+
+/* ---------- etapes numerotees ---------- */
+body.cft-skin .etape{display:flex;gap:16px;margin:18px 0;align-items:flex-start}
+body.cft-skin .numero{
+  flex:0 0 36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:rgba(224,189,124,.1);border:1px solid rgba(224,189,124,.4);
+  color:var(--cft-or);font-weight:700;font-size:14px;font-family:var(--cft-serif);
+}
+body.cft-skin .etape p,
+body.cft-skin .etape div{margin:4px 0 0;font-size:15px;color:#d3d9e4}
+
+/* ---------- encadres ---------- */
+body.cft-skin .honnete,
+body.cft-skin .limite{
+  border-left:3px solid var(--cft-or2);background:rgba(255,255,255,.025);
+  padding:16px 20px;border-radius:0 12px 12px 0;color:var(--cft-gris);
+  font-size:14.5px;margin-top:20px;
+}
+body.cft-skin .alerte,
+body.cft-skin .warn{
+  border:1px solid #4a2226;background:#160f11;color:#f0dada;
+  border-radius:13px;padding:15px 20px;margin:18px 0;font-size:14.5px;
+}
+
+/* ---------- grilles ---------- */
+body.cft-skin .grille{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:18px 0}
+@media(max-width:760px){body.cft-skin .grille{grid-template-columns:1fr}}
+body.cft-skin .grille .carte{margin:0}
+
+/* ---------- tableaux ---------- */
+body.cft-skin table{width:100%;border-collapse:collapse;margin:20px 0;font-size:14.5px}
+body.cft-skin th{
+  text-align:left;color:var(--cft-or);font-size:11.5px;letter-spacing:.1em;
+  text-transform:uppercase;font-weight:700;padding:10px 12px;border-bottom:1px solid var(--cft-bord);
+}
+body.cft-skin td{padding:11px 12px;border-bottom:1px solid rgba(255,255,255,.055);color:#d3d9e4;vertical-align:top}
+
+/* ---------- details / FAQ ---------- */
+body.cft-skin details{
+  border:1px solid var(--cft-bord);border-radius:13px;padding:14px 18px;
+  margin:10px 0;background:rgba(255,255,255,.018);
+}
+body.cft-skin summary{cursor:pointer;font-weight:600;color:var(--cft-texte)}
+body.cft-skin details p{margin:10px 0 0;color:var(--cft-gris);font-size:14.5px}
+
+/* ---------- liens dans le texte ---------- */
+body.cft-skin main p a,
+body.cft-skin .carte p a{border-bottom:1px solid rgba(224,189,124,.35);text-decoration:none}
+body.cft-skin main p a:hover{border-bottom-color:var(--cft-or)}
+
+/* ---------- images ---------- */
+body.cft-skin main img{max-width:100%;height:auto;border-radius:14px;border:1px solid var(--cft-bord)}
+
+/* ---------- variante claire (GeneProof) ---------- */
+body.cft-skin--clair{background:#fbfbf8;color:#12211b}
+body.cft-skin--clair .carte{background:#fff;border-color:#e4e8e1}
+body.cft-skin--clair main h2{color:#12211b}
+body.cft-skin--clair main ul li{border-bottom-color:#eceee9;color:#2c3a33}
+body.cft-skin--clair .honnete{border-left-color:#0e6b4e;background:#f4f6f2;color:#4a5c54}
+body.cft-skin--clair .btn,
+body.cft-skin--clair .btn-second,
+body.cft-skin--clair .btn-ligne,
+body.cft-skin--clair .btn-o{
+  border-color:#d8ded6 !important;background:#fff !important;color:#12211b !important;
+}
+body.cft-skin--clair .btn-p,
+body.cft-skin--clair .btn-or,
+body.cft-skin--clair .bouton{
+  background:linear-gradient(180deg,#0e6b4e,#0a5a41) !important;color:#fff !important;
+  border-color:transparent !important;
+}
