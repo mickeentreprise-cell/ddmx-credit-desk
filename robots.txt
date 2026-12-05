@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /gig/
+
 Sitemap: https://cryptofuturetech.org/sitemap.xml

@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!--CFT-HEAD-->
+<title>Vérifier un jeton avant d'acheter : les 9 outils, et ce qu'ils ne voient pas</title>
+<meta name="description" content="Les 9 outils gratuits pour vérifier un jeton BEP-20, dans l'ordre, avec l'angle mort de chacun et la méthode en 10 minutes.">
+<link rel="canonical" href="https://cryptofuturetech.org/blog/verifier-un-jeton-avant-achat.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Crypto Future Tech">
+<meta property="og:title" content="Vérifier un jeton avant d'acheter : les 9 outils, et ce qu'ils ne voient pas">
+<meta property="og:description" content="Les 9 outils gratuits pour vérifier un jeton BEP-20, dans l'ordre, avec l'angle mort de chacun et la méthode en 10 minutes.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cryptofuturetech.org/blog/verifier-un-jeton-avant-achat.html">
+<meta property="og:image" content="https://cryptofuturetech.org/images/partage.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Vérifier un jeton avant d'acheter : les 9 outils, et ce qu'ils ne voient pas">
+<meta name="twitter:description" content="Les 9 outils gratuits pour vérifier un jeton BEP-20, dans l'ordre, avec l'angle mort de chacun et la méthode en 10 minutes.">
+<meta name="twitter:image" content="https://cryptofuturetech.org/images/partage.png">
+<meta name="theme-color" content="#08090d">
+<link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://cryptofuturetech.org/"}, {"@type": "ListItem", "position": 2, "name": "Journal", "item": "https://cryptofuturetech.org/blog/"}, {"@type": "ListItem", "position": 3, "name": "Journal", "item": "https://cryptofuturetech.org/blog/verifier-un-jeton-avant-achat.html"}]}</script>
+<!--/CFT-HEAD-->
+
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+
+<style>
+  :root{--fond:#08090d;--carte:#12161f;--bord:#232a38;--texte:#eef1f6;--gris:#98a2b3;--gris2:#6b7688;--or:#d9b571;--or2:#b08d4a;--vert:#3fb950;--rouge:#e86565;--bleu:#6aa9ff}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--fond);color:var(--texte);font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;line-height:1.72;-webkit-font-smoothing:antialiased}
+  a{color:var(--or);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .enveloppe{max-width:760px;margin:0 auto;padding:0 22px}
+  .entete{padding:56px 0 8px}
+  .sur{display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--or);background:rgba(217,181,113,.08);border:1px solid rgba(217,181,113,.22);padding:6px 13px;border-radius:100px;font-weight:600}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(30px,4.6vw,46px);line-height:1.14;letter-spacing:-.02em;margin:20px 0 0}
+  .chapeau{color:var(--gris);font-size:18px;margin-top:18px}
+  .meta{color:var(--gris2);font-size:13px;margin-top:18px;display:flex;gap:14px;flex-wrap:wrap}
+  .meta span{display:inline-flex;align-items:center;gap:6px}
+  main{padding:34px 0 20px}
+  h2{font-family:Georgia,serif;font-weight:600;font-size:clamp(23px,3vw,30px);line-height:1.2;margin:46px 0 14px;letter-spacing:-.01em}
+  h3{font-size:19px;margin:28px 0 8px;color:var(--texte)}
+  p{margin:12px 0;color:#d3d9e4}
+  ul,ol{margin:12px 0 12px 22px;color:#d3d9e4}
+  li{margin:7px 0}
+  strong{color:#fff}
+  .sommaire{background:var(--carte);border:1px solid var(--bord);border-radius:14px;padding:18px 22px;margin:26px 0}
+  .sommaire h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gris);margin:0 0 10px;font-family:inherit}
+  .sommaire ol{margin:0 0 0 20px;font-size:15px}
+  .sommaire a{color:#cfd6e3}
+  .tableau{width:100%;border-collapse:collapse;margin:18px 0;font-size:14px;display:block;overflow-x:auto}
+  .tableau th,.tableau td{border-bottom:1px solid var(--bord);padding:10px 12px;text-align:left;vertical-align:top}
+  .tableau th{background:#0e121a;color:var(--or);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+  .carte{background:var(--carte);border:1px solid var(--bord);border-radius:14px;padding:20px 22px;margin:22px 0}
+  .carte h3{margin-top:0}
+  .piege{border-left:3px solid var(--rouge);padding-left:16px;margin:14px 0;color:#e7b4b4}
+  .piege b{color:#ffd7d7}
+  .ok{border-left:3px solid var(--vert);padding-left:16px;margin:14px 0}
+  .cta{background:linear-gradient(180deg,#151a24,#10141c);border:1px solid #2e3648;border-radius:16px;padding:26px;margin:40px 0;text-align:center}
+  .cta h2{margin:0 0 8px;font-size:24px}
+  .cta p{color:var(--gris);margin:0 0 18px}
+  .btn{display:inline-block;padding:13px 24px;border-radius:11px;font-weight:700;font-size:15px;margin:5px}
+  .btn-or{background:linear-gradient(180deg,var(--or),var(--or2));color:#0a0b0f}
+  .btn-ligne{border:1px solid var(--bord);color:var(--texte)}
+  .btn:hover{text-decoration:none;filter:brightness(1.06)}
+  .faq h3{margin-top:26px}
+  .note{font-size:13px;color:var(--gris2);border-top:1px solid var(--bord);margin-top:40px;padding-top:16px}
+  code{background:#141a23;padding:1px 6px;border-radius:5px;font-size:13px}
+</style>
+
+
+
+<style id="cft-ui">
+.cft-skip{position:absolute;left:-9999px}
+.cft-skip:focus{left:12px;top:12px;z-index:999;background:#d9b571;color:#0a0b0f;padding:10px 16px;border-radius:8px}
+.cft-nav{position:relative;z-index:60;background:rgba(8,9,13,.94);border-bottom:1px solid #232a38;
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.cft-nav-in{max-width:1140px;margin:0 auto;padding:0 20px;height:64px;display:flex;align-items:center;gap:16px}
+.cft-brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#eef1f6;font-weight:700;font-size:15px;white-space:nowrap}
+.cft-brand .cft-logo{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;flex:0 0 32px;
+  background:linear-gradient(135deg,#d9b571,#b08d4a);color:#0a0b0f;font-weight:800;font-size:13px;font-family:Georgia,serif}
+.cft-brand small{display:block;font-weight:400;font-size:10px;letter-spacing:.09em;text-transform:uppercase;color:#8b95a7}
+.cft-links{display:flex;gap:2px;margin-left:auto;align-items:center;flex-wrap:nowrap}
+.cft-links a{color:#98a2b3;text-decoration:none;font-size:13.5px;padding:8px 10px;border-radius:8px;white-space:nowrap}
+.cft-links a:hover{color:#eef1f6;background:#141922}
+.cft-links a[aria-current="page"]{color:#d9b571}
+.cft-cta{margin-left:8px;background:linear-gradient(180deg,#d9b571,#b08d4a);color:#0a0b0f !important;
+  font-weight:700;padding:9px 16px !important;border-radius:9px}
+.cft-burger{display:none;margin-left:auto;position:relative}
+.cft-burger summary{list-style:none;cursor:pointer;color:#eef1f6;font-size:20px;padding:6px 10px;border:1px solid #2e3648;border-radius:8px}
+.cft-burger summary::-webkit-details-marker{display:none}
+.cft-burger nav{position:absolute;right:0;top:46px;background:#0d1017;border:1px solid #232a38;border-radius:12px;
+  padding:8px;display:flex;flex-direction:column;min-width:220px;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.cft-burger nav a{color:#cbd3e1;text-decoration:none;padding:10px 12px;border-radius:8px;font-size:14px}
+.cft-burger nav a:hover{background:#141922}
+@media(max-width:960px){.cft-links{display:none}.cft-burger{display:block}}
+.cft-foot{background:#0a0c11;border-top:1px solid #232a38;margin-top:80px;color:#98a2b3;font-size:14px}
+.cft-foot-in{max-width:1140px;margin:0 auto;padding:46px 20px 26px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1.3fr;gap:32px}
+.cft-foot h3{color:#eef1f6;font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin:0 0 12px;font-weight:700}
+.cft-foot a{color:#98a2b3;text-decoration:none;display:block;padding:3px 0}
+.cft-foot a:hover{color:#d9b571}
+.cft-foot strong{color:#eef1f6}
+.cft-foot p{margin:6px 0;line-height:1.5}
+.cft-mail input[type=email]{width:100%;padding:10px 12px;border-radius:9px;border:1px solid #2e3648;background:#11151d;color:#eef1f6;font-size:14px;margin:6px 0}
+.cft-mail button{width:100%;padding:10px 12px;border-radius:9px;border:0;background:linear-gradient(180deg,#d9b571,#b08d4a);color:#0a0b0f;font-weight:700;font-size:14px;cursor:pointer}
+.cft-small{font-size:11.5px;color:#6b7688;margin-top:6px}
+.cft-foot-bas{max-width:1140px;margin:0 auto;padding:16px 20px 30px;border-top:1px solid #1b212c;display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px}
+.cft-foot-bas a{display:inline}
+.cft-foot-bas span{margin-right:auto;color:#6b7688}
+@media(max-width:860px){.cft-foot-in{grid-template-columns:1fr 1fr}.cft-foot-in>div:first-child{grid-column:1/-1}}
+@media(max-width:560px){.cft-foot-in{grid-template-columns:1fr}}
+/* variante claire, pour les sections a fond blanc */
+.cft-nav--clair{background:rgba(255,255,255,.96);border-bottom:1px solid #e4e8e1}
+.cft-nav--clair .cft-brand{color:#12211b}
+.cft-nav--clair .cft-brand small{color:#5a6a63}
+.cft-nav--clair .cft-links a{color:#3d4a44}
+.cft-nav--clair .cft-links a:hover{background:#f0f2ee;color:#12211b}
+.cft-nav--clair .cft-burger summary{color:#12211b;border-color:#d6dcd3}
+.cft-nav--clair .cft-burger nav{background:#fff;border-color:#e4e8e1}
+.cft-nav--clair .cft-burger nav a{color:#26332d}
+.cft-nav--clair .cft-burger nav a:hover{background:#f4f6f2}
+</style>
+</head>
+<body>
+<!--CFT-NAV-->
+<a class="cft-skip" href="#contenu">Aller au contenu</a>
+<header class="cft-nav">
+  <div class="cft-nav-in">
+    <a class="cft-brand" href="/">
+      <span class="cft-logo">CFT</span>
+      <span>Crypto Future Tech<small>Genève</small></span>
+    </a>
+    <nav class="cft-links" aria-label="Navigation principale"><a href="/catalogue.html">Catalogue</a><a href="/audit.html">Audit 90 €</a><a href="/scanner.html">Scanner</a><a href="/livre/">Le livre</a><a href="/jeton/">DDMX</a><a href="/genetics/">GeneProof</a><a href="/blog/">Journal</a><a class="cft-cta" href="/#contact">Me contacter</a></nav>
+    <details class="cft-burger">
+      <summary aria-label="Ouvrir le menu">&#9776;</summary>
+      <nav aria-label="Menu"><a href="/catalogue.html">Catalogue</a><a href="/audit.html">Audit 90 €</a><a href="/scanner.html">Scanner</a><a href="/livre/">Le livre</a><a href="/jeton/">DDMX</a><a href="/genetics/">GeneProof</a><a href="/blog/">Journal</a></nav>
+    </details>
+  </div>
+</header>
+<!--/CFT-NAV-->
+
+
+
+<div class="enveloppe">
+  <header class="entete">
+    <span class="sur">Journal · Vérification</span>
+    <h1>Vérifier un jeton avant d'acheter : les 9 outils, et ce qu'ils ne voient pas</h1>
+    <p class="chapeau">Neuf outils gratuits, dans l'ordre où il faut s'en servir, et surtout l'angle mort de chacun. Parce qu'un scanner qui affiche « propre » ne vous dit jamais ce qu'il n'a pas regardé.</p>
+    <div class="meta"><span>Par Edmond Mickael</span><span>Mis à jour le 5 décembre 2026</span><span>Lecture : 9 minutes</span></div>
+  </header>
+
+  <main id="contenu">
+    <div class="sommaire">
+      <h2>Sommaire</h2>
+      <ol>
+        <li><a href="#angles-morts">Pourquoi les outils automatiques se trompent</a></li>
+        <li><a href="#tableau">Les 9 outils en un tableau</a></li>
+        <li><a href="#outils">Les 9 outils, un par un</a></li>
+        <li><a href="#methode">La méthode en 10 minutes</a></li>
+        <li><a href="#signaux">Les 5 signaux qui doivent arrêter l'achat</a></li>
+        <li><a href="#audit">Quand payer un audit</a></li>
+        <li><a href="#faq">Questions fréquentes</a></li>
+      </ol>
+    </div>
+
+    <h2 id="angles-morts">Pourquoi les outils automatiques se trompent</h2>
+    <p>Un scanner de jetons lit une adresse de contrat et rend une note. Cette note est calculée à partir de motifs connus : une fonction <code>mint</code> publique, un propriétaire qui n'a pas renoncé, une taxe de vente à 100 %, une liquidité retirée. C'est utile, et c'est très loin de suffire.</p>
+    <p>Trois choses échappent structurellement à ce type de lecture.</p>
+
+    <div class="piege"><b>1. Le proxy.</b> Beaucoup de jetons ne sont pas un contrat, mais une enveloppe de 45 octets qui renvoie tout vers une autre adresse. Le scanner lit l'enveloppe, y trouve peu de choses, et conclut « propre ». Le code réel — celui qui peut geler vos transferts — est derrière l'adresse d'implémentation, et cette adresse peut être changée plus tard par le propriétaire.</div>
+
+    <div class="piege"><b>2. Le clone.</b> Un contrat peut porter exactement le nom, le symbole et le logo d'un projet connu. Les outils qui notent le comportement ne voient aucune différence : ce n'est pas un contrat dangereux, c'est simplement le mauvais contrat. Seule l'adresse exacte compte.</div>
+
+    <div class="piege"><b>3. Le volume fabriqué.</b> Un volume d'échanges élevé peut venir de deux portefeuilles qui s'achètent et se revendent le même jeton en boucle. Les agrégateurs affichent alors une activité qui n'existe pas, et le prix paraît solide.</div>
+
+    <p>Un outil n'est donc pas un verdict. C'est un contrôle parmi d'autres. La règle de travail : <strong>chaque contrôle doit être croisé avec un second qui regarde autre chose.</strong></p>
+
+    <h2 id="tableau">Les 9 outils en un tableau</h2>
+    <table class="tableau">
+      <thead><tr><th>#</th><th>Outil</th><th>Ce qu'il voit</th><th>Ce qu'il ne voit pas</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>BscScan</td><td>Code vérifié ou non, propriétaire, renonciation, détenteurs, transactions</td><td>Ce que fait le code : il faut le lire</td></tr>
+        <tr><td>2</td><td>Token Sniffer</td><td>Score automatique, motifs de piège connus, taxes</td><td>Le code derrière un proxy, les clones</td></tr>
+        <tr><td>3</td><td>GoPlus</td><td>Droits du contrat : frappe, gel, listes noires, taxes modifiables</td><td>La logique métier spécifique au projet</td></tr>
+        <tr><td>4</td><td>Honeypot.is</td><td>Simulation d'achat et de revente, taxes réelles</td><td>Un piège qui s'active après un délai ou un nombre d'acheteurs</td></tr>
+        <tr><td>5</td><td>DEXScreener</td><td>Pools réels, liquidité, volume, nombre de trades</td><td>L'origine du volume</td></tr>
+        <tr><td>6</td><td>DexTools</td><td>Historique des ventes, détenteurs, taxes affichées</td><td>Les ventes entre portefeuilles liés</td></tr>
+        <tr><td>7</td><td>BubbleMaps</td><td>Regroupement des portefeuilles, liens entre premiers acheteurs</td><td>Les portefeuilles créés ailleurs et alimentés en stablecoins</td></tr>
+        <tr><td>8</td><td>Slither</td><td>Analyse statique du code source : fonctions risquées, privilèges</td><td>Le code non vérifié, et l'intention de l'auteur</td></tr>
+        <tr><td>9</td><td>CertiK / SlowMist</td><td>Audit humain payant, rapport daté</td><td>Ce qui a été ajouté après l'audit</td></tr>
+      </tbody>
+    </table>
+
+    <h2 id="outils">Les 9 outils, un par un</h2>
+
+    <h3>1. BscScan — le point de départ, toujours</h3>
+    <p>On colle l'adresse du contrat. On regarde trois choses : l'onglet <em>Contract</em> indique si le code est vérifié ; la ligne du propriétaire indique si la propriété a été renoncée ; l'onglet <em>Holders</em> montre la répartition. Un contrat non vérifié n'est pas forcément malveillant, mais personne — vous compris — ne peut savoir ce qu'il fait.</p>
+    <p class="ok">Ce que ça vaut : c'est la seule source qui montre la vérité brute, sans note, sans interprétation.</p>
+
+    <h3>2. Token Sniffer — la note, et ses limites</h3>
+    <p>L'outil rend un score sur 100 et signale les motifs classiques : taxe de vente confiscatoire, fonction de retrait, blocage des transferts. Pratique pour écarter vite les cas évidents.</p>
+    <p class="piege">L'angle mort : sur une enveloppe proxy, il n'a presque rien à lire. Un score élevé sur un proxy veut dire « je n'ai rien vu », pas « il n'y a rien ».</p>
+
+    <h3>3. GoPlus — les droits du contrat</h3>
+    <p>C'est le contrôle le plus utile et le plus ignoré. GoPlus répond à des questions concrètes : le propriétaire peut-il créer de nouveaux jetons ? Peut-il geler un portefeuille ? Peut-il modifier la taxe après votre achat ? Peut-il mettre votre adresse sur une liste noire ?</p>
+    <p class="ok">La question à retenir : <strong>est-ce que le propriétaire peut changer les règles après mon achat ?</strong> Si oui, aucun autre score n'a d'importance.</p>
+
+    <h3>4. Honeypot.is — est-ce que je peux revendre ?</h3>
+    <p>L'outil simule un achat puis une revente et mesure les taxes réelles. C'est le seul contrôle qui teste le comportement au lieu de lire du code.</p>
+    <p class="piege">L'angle mort : un piège peut être différé. Le contrat autorise les ventes pendant les premières heures, puis les bloque quand un seuil est atteint. Une simulation à l'instant T ne le verra pas.</p>
+
+    <h3>5. DEXScreener — où est l'argent</h3>
+    <p>On vérifie qu'il existe un pool réel, avec quelle liquidité, depuis quand, et combien de trades. Un pool de quelques milliers de dollars ne supportera pas votre vente, même si le prix affiché est correct.</p>
+    <p class="piege">L'angle mort : le volume. Un volume élevé n'est pas une preuve de demande, c'est une preuve que des transactions ont eu lieu.</p>
+
+    <h3>6. DexTools — l'historique des ventes</h3>
+    <p>L'onglet des transactions montre si des gens ont réussi à vendre, à quel prix et à quel moment. Un jeton où l'on ne voit que des achats est un jeton où personne n'est sorti.</p>
+
+    <h3>7. BubbleMaps — qui détient vraiment</h3>
+    <p>L'outil regroupe les portefeuilles qui se sont financés les uns les autres et affiche des bulles. Si les dix premiers acheteurs se financent tous depuis la même source, la « distribution » est une illusion : une seule personne détient la majorité.</p>
+
+    <h3>8. Slither — lire le code</h3>
+    <p>Analyseur statique pour Solidity. Il repère les fonctions de mint, de pause, de blacklist, les appels externes non protégés, les privilèges du propriétaire. Il exige le code source : sur un contrat non vérifié, il ne sert à rien.</p>
+
+    <h3>9. CertiK, SlowMist — l'audit humain</h3>
+    <p>Un audit payant, daté, avec un rapport. C'est utile pour un projet sérieux qui lève des fonds. Ce n'est pas une garantie : il porte sur un état du code à une date donnée. Ce qui est ajouté après l'audit n'est pas couvert.</p>
+
+    <h2 id="methode">La méthode en 10 minutes</h2>
+    <p>Dans cet ordre, sans sauter d'étape.</p>
+    <ol>
+      <li><strong>L'adresse exacte.</strong> Celle du contrat, recopiée depuis le site officiel du projet — jamais depuis une réponse sur un réseau social.</li>
+      <li><strong>Code vérifié ?</strong> BscScan, onglet <em>Contract</em>. Non vérifié = on arrête ici.</li>
+      <li><strong>Proxy ?</strong> Si le code fait 45 octets ou contient <code>delegatecall</code>, on note l'adresse d'implémentation, et on la vérifie aussi.</li>
+      <li><strong>Propriétaire renoncé ?</strong> Sinon, quels droits reste-t-il ?</li>
+      <li><strong>Droits du contrat.</strong> GoPlus : mint, gel, blacklist, taxe modifiable.</li>
+      <li><strong>Revente possible.</strong> Honeypot.is : achat et vente simulés.</li>
+      <li><strong>Liquidité.</strong> DEXScreener : montant du pool, âge, verrouillage.</li>
+      <li><strong>Ventes réelles.</strong> DexTools : y a-t-il des vendeurs, à quelle heure, à quel prix.</li>
+      <li><strong>Concentration.</strong> BubbleMaps : les premiers portefeuilles sont-ils liés ?</li>
+      <li><strong>Le code.</strong> Slither si vous savez lire Solidity, sinon un œil humain.</li>
+      <li><strong>Croisement.</strong> Deux contrôles au moins doivent se contredire avant de conclure quoi que ce soit.</li>
+      <li><strong>Décision.</strong> Si un seul des cinq signaux ci-dessous est présent, on n'achète pas.</li>
+    </ol>
+
+    <h2 id="signaux">Les 5 signaux qui doivent arrêter l'achat</h2>
+    <ul>
+      <li><strong>Le propriétaire peut frapper des jetons à volonté.</strong> Votre part est diluable à tout moment.</li>
+      <li><strong>Le propriétaire peut geler les transferts ou blacklister une adresse.</strong> Vous pouvez être bloqué après l'achat.</li>
+      <li><strong>La liquidité est faible et non verrouillée.</strong> Le retrait du pool fait tomber le prix à zéro.</li>
+      <li><strong>Les dix premiers portefeuilles se financent à la même source.</strong> Vous achetez à un vendeur unique.</li>
+      <li><strong>Aucune vente visible dans l'historique.</strong> Personne n'est encore sorti, et ce n'est pas une bonne nouvelle.</li>
+    </ul>
+
+    <div class="cta">
+      <h2>Vérifier une adresse en 30 secondes</h2>
+      <p>Le scanner gratuit lit le contrat, la liquidité et les droits du propriétaire sur BNB Chain.</p>
+      <a class="btn btn-or" href="/scanner.html">Ouvrir le scanner</a>
+      <a class="btn btn-ligne" href="/audit.html">Faire auditer un contrat — 90 €</a>
+    </div>
+
+    <h2 id="audit">Quand payer un audit</h2>
+    <p>Les neuf outils ci-dessus coûtent zéro et couvrent l'essentiel des cas. L'audit devient utile dans trois situations : vous avez écrit le contrat et vous voulez un regard extérieur avant de déployer ; vous investissez une somme qui justifie deux heures de lecture ; vous êtes sur un proxy et vous ne savez pas lire l'implémentation.</p>
+    <p>Ce que je livre dans l'audit à 90 € : la liste des fonctions dangereuses avec le numéro de ligne, ce qu'elles permettent concrètement, et la correction. Ce que je ne livre pas : une promesse de sécurité. Un contrat peut être propre et le projet malhonnête — l'audit regarde le code, pas les intentions.</p>
+    <p>Si vous voulez juste un second avis rapide sur un jeton que vous êtes sur le point d'acheter, le <a href="/rapport.html">rapport de risque à 19 €</a> répond en deux heures.</p>
+
+    <h2 id="faq" class="faq">Questions fréquentes</h2>
+
+    <h3>Peut-on vérifier un jeton sans savoir lire le code ?</h3>
+    <p>Oui, jusqu'à un point précis : vous pouvez détecter les pièges classiques et les droits dangereux avec GoPlus, Honeypot.is et BubbleMaps. Ce que vous ne pouvez pas faire, c'est repérer une fonction malveillante écrite pour votre cas particulier. C'est exactement la frontière où l'audit humain devient nécessaire.</p>
+
+    <h3>Pourquoi Token Sniffer dit « propre » alors que le jeton est un piège ?</h3>
+    <p>Parce que le score porte sur ce que l'outil a pu lire. Sur un proxy de 45 octets, il lit une enveloppe vide et n'a rien à signaler. Le code dangereux est derrière l'adresse d'implémentation, et cette adresse peut changer.</p>
+
+    <h3>Combien de temps prend une vérification sérieuse ?</h3>
+    <p>Dix minutes pour les neuf contrôles automatiques, une heure à deux heures si vous lisez le code. Ce qui prend du temps, ce n'est pas la vérification, c'est de renoncer à acheter quand un contrôle échoue.</p>
+
+    <h3>Un audit CertiK garantit-il quelque chose ?</h3>
+    <p>Il garantit qu'un tiers a lu un état du code à une date donnée. Il ne garantit ni que le code n'a pas changé depuis, ni que l'équipe est honnête, ni que la liquidité restera. Un audit est une pièce du dossier, pas un verdict.</p>
+
+    <h3>Que faire si la liquidité n'est pas verrouillée ?</h3>
+    <p>Considérer que le prix peut tomber à zéro à tout moment, parce que celui qui détient les jetons de liquidité peut les retirer. Si le verrouillage existe, vérifiez la date de fin et le contrat qui détient les jetons — pas une capture d'écran.</p>
+
+    <h3>Un jeton peut-il devenir dangereux après l'achat ?</h3>
+    <p>Oui, et c'est le cas le plus fréquent. Un contrat avec un propriétaire actif peut activer le gel, augmenter la taxe ou blacklister une adresse après votre achat. C'est pourquoi la question « qui garde le contrôle » compte plus que la note du scanner.</p>
+
+    <p class="note">Les neuf outils cités sont des services tiers, indépendants de Crypto Future Tech. Aucun lien n'est sponsorisé. Cette page décrit des méthodes de vérification ; elle ne constitue ni un conseil en investissement, ni une garantie sur un jeton quelconque.</p>
+  </main>
+</div>
+
+
+
+<!--CFT-FOOT-->
+<footer class="cft-foot" id="contact">
+  <div class="cft-foot-in">
+    <div>
+      <p><strong>Crypto Future Tech</strong><br>Genève · Edmond Mickael</p>
+      <p>Raison individuelle<br>IDE CH-660.6.918.025-9</p>
+      <p><a href="mailto:micke.entreprise@gmail.com">micke.entreprise@gmail.com</a></p>
+    </div>
+    <div><h3>Produits</h3><a href="/catalogue.html">Catalogue</a><a href="/audit.html">Audit de contrat — 90 €</a><a href="/rapport.html">Rapport de risque — 19 €</a><a href="/scanner.html">Scanner de jetons</a><a href="/service/">Lancement Web3</a><a href="/livre/">Le livre</a><a href="/service/coffret/">Coffret Saison 1</a></div>
+    <div><h3>Preuves</h3><a href="/securite.html">Sécurité des fonds</a><a href="/alerte.html">Alerte on-chain</a><a href="/ai/">Crédit des agents IA</a><a href="/jeton/dashboard.html">DDMX — transparence</a><a href="/entreprise/">Registre du commerce</a><a href="/genetics/">GeneProof</a><a href="/api/">API pour agents</a><a href="/blog/">Journal</a></div>
+    <div class="cft-mail">
+      <h3>L'extrait du livre</h3>
+      <p>Les huit premiers chapitres, par email.</p>
+      <form action="https://formsubmit.co/micke.entreprise@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="Inscription — cryptofuturetech.org">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://cryptofuturetech.org/livre/extrait.html">
+        <input type="text" name="_honey" style="display:none">
+        <input type="email" name="email" required placeholder="votre@email" aria-label="Votre adresse email">
+        <button type="submit">Recevoir l'extrait</button>
+      </form>
+      <p class="cft-small">Gratuit, sans revente. Désinscription en un clic.</p>
+    </div>
+  </div>
+  <div class="cft-foot-bas">
+    <span>© 2026 Crypto Future Tech · Genève</span>
+    <a href="/plan-du-site.html">Plan du site</a>
+    <a href="/legal/mentions-legales.html">Mentions légales</a>
+    <a href="/legal/confidentialite.html">Confidentialité</a>
+  </div>
+</footer>
+<!--/CFT-FOOT-->
+</body>
+</html>
