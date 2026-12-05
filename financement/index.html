@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Financer la recherche ouverte — Crypto Future Tech</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Soutenez une recherche ouverte sur la longévité : analyse des preuves publiées, outils open source, calcul GPU transparent. Dons libres, budget public, aucun retour financier, aucune promesse.">
+<style>
+  :root{--ink:#12211b;--muted:#5a6a63;--line:#e4e8e1;--bg:#fbfbf8;--green:#0e6b4e;--green-soft:#e8f5ef;--gold:#b45309;--gold-soft:#fff7ea;--radius:18px}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  .trust{background:#0f231c;color:#dfeee8;font-size:13px}
+  .trust .wrap{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;padding:9px 24px}
+  .trust span{display:inline-flex;align-items:center;gap:7px}
+  .dot{width:6px;height:6px;border-radius:50%;background:#4ade80;display:inline-block}
+  nav{background:rgba(251,251,248,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 24px}
+  .marque{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--ink)}
+  .logo{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#0e6b4e,#4ade80);display:grid;place-items:center;color:#fff;font-weight:800}
+  nav .liens{display:flex;gap:18px;font-size:14.5px;font-weight:600;color:#33443c;flex-wrap:wrap}
+  nav .liens a{color:#33443c}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:11px;font-weight:750;font-size:15px;border:1px solid transparent;cursor:pointer}
+  .btn-p{background:var(--green);color:#fff;box-shadow:0 10px 24px -12px rgba(14,107,78,.55)}
+  .btn-o{background:#fff;color:var(--ink);border-color:var(--line)}
+  .btn-sm{padding:10px 16px;font-size:14px;border-radius:10px}
+  header{padding:56px 0 40px}
+  .grille-hero{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+  .kicker{display:inline-flex;background:var(--green-soft);color:#0b5a41;font-size:12.5px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;padding:8px 13px;border-radius:999px;margin-bottom:18px}
+  h1{font-size:clamp(32px,4.4vw,52px);line-height:1.07;letter-spacing:-1.5px;margin:0 0 18px;font-weight:850}
+  h1 em{font-style:normal;color:var(--green)}
+  .chapeau{font-size:19px;color:#41524a;max-width:620px;margin:0 0 24px}
+  .actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+  .micro{font-size:13.5px;color:var(--muted);margin-top:14px}
+  .visuel img{width:100%;height:380px;object-fit:cover;border-radius:24px;box-shadow:0 28px 60px -32px rgba(18,33,27,.45)}
+  .encart{position:absolute;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:0 18px 40px -20px rgba(18,33,27,.3)}
+  .visuel{position:relative}
+  .encart b{display:block;font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px}
+  .encart span{font-size:22px;font-weight:850;color:var(--green)}
+  .section{padding:60px 0;border-top:1px solid var(--line)}
+  .sur-titre{font-size:12.5px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--green);margin:0 0 10px}
+  h2{font-size:clamp(26px,3.2vw,36px);letter-spacing:-1px;line-height:1.15;margin:0 0 12px;font-weight:850}
+  .sous{color:#4a5b53;font-size:18px;max-width:760px;margin:0 0 30px}
+  .cartes{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+  .carte{background:#fff;border:1px solid var(--line);border-radius:15px;padding:20px}
+  .carte b{display:block;font-size:16px;margin-bottom:6px}
+  .carte p{margin:0;font-size:14.5px;color:#4a5b53}
+  .carte .n{font-size:26px;font-weight:850;color:var(--green);letter-spacing:-.5px}
+  table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line);font-size:15px}
+  th{background:#f4f7f3;font-size:12.5px;text-transform:uppercase;letter-spacing:.8px;color:#41524a}
+  td:last-child{font-weight:750}
+  .dons{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:8px}
+  .don{background:#fff;border:1px solid var(--line);border-radius:15px;padding:20px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+  .don .prix{font-size:30px;font-weight:850;letter-spacing:-1.2px}
+  .don p{font-size:13.5px;color:var(--muted);margin:0}
+  .don .btn{margin-top:auto;width:100%}
+  .note{background:var(--gold-soft);border:1px solid #f0dfc0;color:#6b4a12;border-radius:14px;padding:16px 18px;font-size:14px;margin-top:18px}
+  .deux{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+  .liste{list-style:none;padding:0;margin:0}
+  .liste li{display:flex;gap:10px;margin:0 0 12px;color:#3c4d45}
+  .liste .v{flex:0 0 22px;width:22px;height:22px;border-radius:50%;background:var(--green-soft);color:var(--green);display:grid;place-items:center;font-size:12px;font-weight:900;margin-top:2px}
+  .liste .x{flex:0 0 22px;width:22px;height:22px;border-radius:50%;background:#fff1f3;color:#be123c;display:grid;place-items:center;font-size:12px;font-weight:900;margin-top:2px}
+  details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}
+  summary{font-weight:800;cursor:pointer;list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";float:right;color:var(--green);font-weight:900}
+  details[open] summary::after{content:"–"}
+  details p{margin:12px 0 0;color:#43554c;font-size:15px}
+  .final{background:linear-gradient(135deg,#0e6b4e,#11906a);color:#fff;border-radius:24px;padding:44px 38px;display:flex;align-items:center;justify-content:space-between;gap:26px;flex-wrap:wrap}
+  .final h2{color:#fff;margin:0 0 8px}
+  .final p{color:#d8f3e6;margin:0;max-width:600px}
+  .final .btn-p{background:#fff;color:#0b5a41}
+  footer{background:#0f231c;color:#c9dcd3;margin-top:60px;padding:40px 0 30px;font-size:13.5px}
+  footer a{color:#a7e8c9}
+  footer b{color:#fff}
+  .petit{margin-top:24px;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);color:#93b0a3;font-size:12.5px;line-height:1.65}
+  @media(max-width:960px){.grille-hero,.deux{grid-template-columns:1fr}.visuel img{height:280px}}
+  @media(max-width:720px){nav .liens{display:none}.wrap{padding:0 18px}header{padding:38px 0 26px}.section{padding:44px 0}.chapeau{font-size:17px}th,td{padding:11px 12px;font-size:14px}.final{padding:30px 22px}}
+</style>
+</head>
+<body>
+
+<div class="trust"><div class="wrap">
+  <span><i class="dot"></i>Recherche ouverte</span>
+  <span><i class="dot"></i>Budget public</span>
+  <span><i class="dot"></i>Données publiques</span>
+  <span><i class="dot"></i>Aucun retour financier</span>
+</div></div>
+
+<nav><div class="wrap">
+  <a class="marque" href="https://cryptofuturetech.org/"><span class="logo">π</span> Recherche ouverte</a>
+  <div class="liens">
+    <a href="#fait">Ce qui est fait</a>
+    <a href="#dons">Donner</a>
+    <a href="#machines">Les machines</a>
+    <a href="#transparence">Transparence</a>
+    <a href="/genetics/">GeneProof</a>
+    <a href="https://cryptofuturetech.org/">Crypto Future Tech</a>
+  </div>
+  <a class="btn btn-p btn-sm" href="https://www.paypal.com/ncp/payment/PLB-XHM53L2SNKJE">Donner 10 €</a>
+</div></nav>
+
+<header><div class="wrap grille-hero">
+  <div>
+    <span class="kicker">Fonds de recherche — Crypto Future Tech</span>
+    <h1>Les découvertes coûtent du calcul. <em>Le calcul se finance.</em></h1>
+    <p class="chapeau">
+      Ce fonds finance une recherche ouverte sur la longévité : analyse critique des
+      publications, fiches de preuves sourcées, outils open source — et les machines
+      nécessaires pour tester les modèles au lieu d'en parler.
+    </p>
+    <div class="actions">
+      <a class="btn btn-p" href="#dons">Faire un don — dès 5 €</a>
+      <a class="btn btn-o" href="#fait">Voir ce qui est déjà publié</a>
+    </div>
+    <p class="micro">Dons libres via PayPal · budget et dépenses publiés · aucun retour financier, aucune promesse de résultat.</p>
+  </div>
+  <div class="visuel">
+    <img src="/genetics/img/molecule.jpg" alt="Recherche en laboratoire">
+    <div class="encart" style="left:-18px;bottom:22px">
+      <b>Objectif matériel</b>
+      <span>4 300 €</span>
+      <p style="margin:4px 0 0;font-size:12.5px;color:#5a6a63">machine locale pour le modèle 27B</p>
+    </div>
+  </div>
+</div></header>
+
+<section class="section" id="fait"><div class="wrap">
+  <p class="sur-titre">Vérifiable</p>
+  <h2>Ce que le programme a déjà produit</h2>
+  <p class="sous">Pas des promesses : des fichiers consultables, des chiffres recalculés, des sources.</p>
+  <div class="cartes">
+    <div class="carte"><div class="n">6</div><b>brevets analysés</b><p>Les 6 demandes internationales de Seragon Biosciences — toutes sur la fabrication NMN/NR. Aucune sur la molécule vedette.</p></div>
+    <div class="carte"><div class="n">1</div><b>article intégral recalculé</b><p>SRN-901 : +33,02 % de durée restante mais +10,72 % en durée totale. Analyse des 73 786 caractères du texte, pas du résumé.</p></div>
+    <div class="carte"><div class="n">8</div><b>fiches de preuves</b><p>/genetics/ : un gène par fiche, expériences comptées, hallmarks, associations humaines, DOI.</p></div>
+    <div class="carte"><div class="n">3</div><b>serveurs MCP open source</b><p>Cell2Sentence, OpenGenes, Atomica — outils réutilisables par d'autres chercheurs.</p></div>
+  </div>
+</div></section>
+
+<section class="section" id="dons" style="background:#fff"><div class="wrap">
+  <p class="sur-titre">Donner</p>
+  <h2>Un don = des heures de calcul</h2>
+  <p class="sous">
+    Le calcul GPU se loue à l'heure (A100 80 Go ≈ 2,95 €/h, H100 80 Go ≈ 4,05 €/h).
+    Chaque palier correspond à un travail précis, annoncé et publié ensuite.
+  </p>
+  <div class="dons">
+    <div class="don"><div class="prix">5 €</div><p>1 h 30 de calcul A100 pour les tests de modèle.</p><a class="btn btn-p btn-sm" href="https://www.paypal.com/ncp/payment/PLB-R78CK9K4WGAB">Donner 5 €</a></div>
+    <div class="don"><div class="prix">10 €</div><p>3 h de calcul pour vérifier la prédiction d'âge.</p><a class="btn btn-p btn-sm" href="https://www.paypal.com/ncp/payment/PLB-XHM53L2SNKJE">Donner 10 €</a></div>
+    <div class="don"><div class="prix">25 €</div><p>Une journée de calcul pour le pont knockout × hallmarks.</p><a class="btn btn-p btn-sm" href="https://www.paypal.com/ncp/payment/PLB-FYZQBHNB26TW">Donner 25 €</a></div>
+    <div class="don"><div class="prix">50 €</div><p>Un test complet de bout en bout, résultats publiés avec contrôles.</p><a class="btn btn-p btn-sm" href="https://www.paypal.com/ncp/payment/PLB-HJGVLRCKNYTM">Donner 50 €</a></div>
+    <div class="don"><div class="prix">100 €</div><p>Une semaine de calcul (tests, contrôles, jeux de données ouverts).</p><a class="btn btn-p btn-sm" href="https://www.paypal.com/ncp/payment/PLB-EPL63N4MQKUG">Donner 100 €</a></div>
+  </div>
+  <p class="micro" style="margin-top:16px">Montant libre possible : <a href="https://www.paypal.com/paypalme/mike64971">paypal.me/mike64971</a>. Paiement PayPal sécurisé, reçu fourni. Pour un virement, un don en nature (heures GPU, matériel, données) ou une facture : <a href="mailto:micke.entreprise@gmail.com?subject=Financement%20recherche%20ouverte">micke.entreprise@gmail.com</a>.</p>
+  <div class="note">
+    <b>Ce que ce n'est pas.</b> Ces dons ne sont ni un investissement, ni un achat de part, ni une promesse de rendement. Aucun retour financier n'est offert. Aucune garantie de résultat scientifique ou de longévité n'est donnée. La déductibilité fiscale n'est pas garantie : vérifiez selon votre pays.
+  </div>
+</div></section>
+
+<section class="section" id="machines"><div class="wrap">
+  <p class="sur-titre">Le matériel</p>
+  <h2>Ce qu'il faut acheter, et pourquoi</h2>
+  <p class="sous">Le modèle de prédiction d'âge cellulaire pèse 54,5 Go en précision native : sans machine à 80 Go de mémoire, on ne peut pas le tester sérieusement.</p>
+  <table>
+    <thead><tr><th>Poste</th><th>Détail</th><th>Prix estimé</th></tr></thead>
+    <tbody>
+      <tr><td>Calcul à l'heure — A100 80 Go</td><td>Cloud, facturation à la seconde ; tests et lots ponctuels</td><td>≈ 2,95 €/h</td></tr>
+      <tr><td>Calcul à l'heure — H100 80 Go</td><td>Cloud, serveur du modèle pour les campagnes longues</td><td>≈ 4,05 €/h</td></tr>
+      <tr><td><b>Machine locale — Mac Studio 128 Go</b></td><td>Fait tourner le modèle 27B en précision native, sans cloud ni abonnement</td><td>≈ 4 300 €</td></tr>
+      <tr><td>Alternative — station 2 × RTX 4090 (48 Go)</td><td>Modèle quantifié 4 bits ; moins cher, plus rapide à amortir</td><td>≈ 3 500 €</td></tr>
+      <tr><td>Sauvegarde et archivage</td><td>4 To + copie hors site des jeux de données et résultats</td><td>≈ 250 €</td></tr>
+      <tr><td>Protocole cellulaire (option labo)</td><td>Réactifs, kits sénescence/autophagie, main-d'œuvre</td><td>2 000 – 4 000 €</td></tr>
+      <tr><td>Séquençage ARN (option)</td><td>39 échantillons pour la lecture transcriptionnelle</td><td>6 000 – 10 000 €</td></tr>
+    </tbody>
+  </table>
+  <p class="micro">Prix indicatifs constatés en décembre 2026 ; ils sont révisés dans le budget public. Aucune dépense n'est engagée sans être annoncée.</p>
+</div></section>
+
+<section class="section" id="transparence" style="background:#fff"><div class="wrap">
+  <p class="sur-titre">Transparence</p>
+  <h2>Chaque euro laisse une trace</h2>
+  <div class="deux">
+    <div>
+      <ul class="liste">
+        <li><span class="v">1</span><div><b>Budget public</b> — les postes ci-dessus, et chaque dépense réelle une fois faite.</div></li>
+        <li><span class="v">2</span><div><b>Reçus conservés</b> — disponibles sur demande, montants et dates.</div></li>
+        <li><span class="v">3</span><div><b>Résultats publiés</b> — chaque campagne de calcul publie ses chiffres, y compris les échecs.</div></li>
+        <li><span class="v">4</span><div><b>Sorties ouvertes</b> — données sous licence libre, code sous MIT.</div></li>
+      </ul>
+    </div>
+    <div>
+      <h3 style="margin-top:0">Ce que le fonds ne finance pas</h3>
+      <ul class="liste">
+        <li><span class="x">×</span><div>Des salaires ou des dividendes</div></li>
+        <li><span class="x">×</span><div>De la publicité ou des promesses de guérison</div></li>
+        <li><span class="x">×</span><div>L'achat de compléments ou de produits commerciaux</div></li>
+        <li><span class="x">×</span><div>Un investissement financier, un token ou un rendement</div></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <p class="sur-titre">Questions</p>
+  <h2>Avant de donner</h2>
+  <details open><summary>Pourquoi financer ce programme plutôt qu'un autre ?</summary><p>Parce que le travail est vérifiable et déjà commencé : l'analyse des 6 brevets, le recalcul de l'étude SRN-901 et les 8 fiches sont en ligne. Le don finance l'étape suivante, pas un discours.</p></details>
+  <details><summary>Où va l'argent concrètement ?</summary><p>En priorité aux heures de calcul GPU (tests du modèle de prédiction d'âge et du pont knockout × hallmarks), puis au matériel local quand l'objectif est atteint, et à l'archivage. Le budget détaillé est publié sur cette page.</p></details>
+  <details><summary>Est-ce déductible des impôts ?</summary><p>Ce n'est pas garanti. La structure est une raison individuelle suisse (Crypto Future Tech, Genève) : selon votre pays, un don à une structure non caritative peut ne pas être déductible. Vérifiez avant de donner.</p></details>
+  <details><summary>Puis-je donner en crypto ou en nature ?</summary><p>Oui, sur demande : heures GPU offertes (crédits Lambda/RunPod), matériel, jeux de données. Écrivez à micke.entreprise@gmail.com — adresse de réception fournie au cas par cas.</p></details>
+  <details><summary>Quel est le risque que rien ne sorte ?</summary><p>Le risque zéro n'existe pas en recherche. Ce qui est garanti, c'est la publication des résultats obtenus — positifs ou négatifs — et le compte-rendu de l'usage des fonds.</p></details>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="final">
+    <div>
+      <h2>Le prochain test coûte 5 € de calcul.</h2>
+      <p>Un don, même petit, transforme une analyse théorique en mesure réelle. Et tout ce qui en sort est publié.</p>
+    </div>
+    <div class="actions">
+      <a class="btn btn-p" href="https://www.paypal.com/ncp/payment/PLB-XHM53L2SNKJE">Donner 10 €</a>
+      <a class="btn btn-o" href="mailto:micke.entreprise@gmail.com?subject=Financement%20recherche%20ouverte">Proposer un financement</a>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <b>Crypto Future Tech · Fonds de recherche ouverte</b><br>
+  Genève · Edmond Mickael · raison individuelle CH-660.6.918.025-9 · <a href="mailto:micke.entreprise@gmail.com">micke.entreprise@gmail.com</a><br>
+  <span class="petit">
+    Les dons ne sont pas des investissements et ne donnent droit à aucun retour financier.
+    Aucune promesse de résultat scientifique, médical ou de longévité n'est formulée.
+    Documentation de recherche, pas un dispositif médical. Images : CC0 / domaine public (voir <a href="/genetics/img-credits.json">crédits</a>).
+    Dépenses et budget publiés sur cette page.
+  </span>
+</div></footer>
+
+</body>
+</html>
